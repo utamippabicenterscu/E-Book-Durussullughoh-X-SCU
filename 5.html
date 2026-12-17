@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pertemuan 5: الأوزان (Wazan Fi'il) — Durussullughoh X SCU</title>
+<meta name="description" content="Materi Pertemuan 5 buku Durussullughoh X SCU: الأوزان (Al-Awzan) — pengenalan pola kata kerja (wazan fi'il) dalam bahasa Arab, disertai uji formatif.">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{--hijau:#0b3d2e;--hijau2:#14532d;--emas:#c9a227;--emas2:#e7c65b;--krem:#faf6ec;--teks:#22302a}
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Plus Jakarta Sans',sans-serif;color:var(--teks);background:var(--krem);line-height:1.7}
+  .ar{font-family:'Amiri',serif;font-size:1.15em;direction:rtl;unicode-bidi:isolate}
+  nav{position:sticky;top:0;background:var(--hijau);color:#fff;display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center;padding:13px 6%;z-index:50;box-shadow:0 2px 12px rgba(0,0,0,.25)}
+  nav .brand{font-weight:800}
+  nav ul{display:flex;flex-wrap:wrap;gap:15px;list-style:none}
+  nav a{color:#fff;text-decoration:none;font-size:.9rem;opacity:.9}
+  nav a:hover{color:var(--emas2)}
+  .hero{background:linear-gradient(135deg,var(--hijau),var(--hijau2) 60%,#1b6b46);color:#fff;padding:56px 6%}
+  .hero .label{display:inline-block;background:var(--emas);color:var(--hijau);font-weight:800;border-radius:20px;padding:4px 16px;margin-bottom:14px}
+  .hero h1{font-size:2.1rem;line-height:1.25;margin-bottom:10px}
+  .hero h1 .ar{font-size:1.4em}
+  .hero p{max-width:760px;opacity:.92}
+  .hero .btns{margin-top:22px}
+  .btn{display:inline-block;text-decoration:none;font-weight:700;border-radius:30px;padding:11px 24px;margin:4px 6px 4px 0;font-size:.92rem;transition:.2s;border:none;cursor:pointer}
+  .btn-emas{background:var(--emas);color:var(--hijau)}
+  .btn-emas:hover{background:var(--emas2)}
+  .btn-garis{border:2px solid #fff;color:#fff}
+  .btn-garis:hover{background:#fff;color:var(--hijau)}
+  .btn-hijau{background:var(--hijau);color:#fff}
+  .btn-hijau:hover{background:var(--hijau2)}
+  .btn-merah{background:#a33;color:#fff}
+  .wrap{padding:48px 6%;max-width:1050px;margin:0 auto}
+  h2.sec{color:var(--hijau);font-size:1.7rem;border-bottom:3px solid var(--emas);display:inline-block;padding-bottom:6px;margin:34px 0 16px}
+  h2.sec:first-child{margin-top:0}
+  h3{color:var(--hijau2);margin:22px 0 10px;font-size:1.2rem}
+  p{margin-bottom:12px}
+  ul,ol{margin:0 0 14px 22px}
+  li{margin-bottom:6px}
+  .box{border-radius:12px;padding:20px 24px;margin:20px 0;box-shadow:0 5px 16px rgba(11,61,46,.08)}
+  .box-kunci{background:#fff;border-left:6px solid var(--emas)}
+  .box-kasus{background:#fff;border-left:6px solid var(--hijau2)}
+  .box-refleksi{background:#eef4ee;border-left:6px solid var(--hijau)}
+  .box-tips{background:#fff7e0;border-left:6px solid #b7791f}
+  .box-dalil{background:#f0f5ff;border-left:6px solid #2b5fb0}
+  .box-warna{background:#fdeeee;border-left:6px solid #a33}
+  .box h4{color:var(--hijau);margin-bottom:8px}
+  .video{background:#0b241c;color:#fff;border-radius:12px;padding:28px;text-align:center;margin:22px 0}
+  .video .play{font-size:2.2rem}
+  table{width:100%;border-collapse:collapse;background:#fff;margin:16px 0;font-size:.93rem;box-shadow:0 4px 14px rgba(11,61,46,.08);border-radius:10px;overflow:hidden}
+  th{background:var(--hijau);color:#fff;padding:10px 12px;text-align:left}
+  td{padding:9px 12px;border-bottom:1px solid #eee}
+  tr:nth-child(even) td{background:#f8f6ef}
+  .footnav{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin:34px 0}
+  .uji{background:#fff;border-radius:16px;box-shadow:0 8px 26px rgba(11,61,46,.12);padding:34px;margin-top:40px}
+  .uji h2{color:var(--hijau);text-align:center;font-size:1.5rem}
+  .uji .meta{text-align:center;color:#5a6b62;font-size:.9rem;margin-bottom:22px}
+  fieldset{border:2px solid #dfe8e2;border-radius:12px;padding:20px;margin-bottom:26px}
+  legend{font-weight:800;color:var(--hijau2);padding:0 10px}
+  .field{margin-bottom:14px}
+  .field label{display:block;font-weight:600;margin-bottom:5px;font-size:.92rem}
+  .field input,.field select,.field textarea{width:100%;padding:10px 12px;border:1.5px solid #cfd8d2;border-radius:8px;font:inherit;background:#fbfdfb}
+  .field input:focus,.field textarea:focus,.field select:focus{outline:none;border-color:var(--emas)}
+  .q{border-bottom:1px dashed #e3e0d5;padding:14px 4px}
+  .q:last-child{border-bottom:none}
+  .q .tanya{font-weight:600;margin-bottom:8px}
+  .q .opsi{display:block;font-weight:400;padding:5px 8px;border-radius:6px;cursor:pointer}
+  .q .opsi:hover{background:#f3f7f2}
+  .q .opsi input{width:auto;margin-right:8px}
+  .peringatan{background:#fff7e0;border:1.5px solid #e7c65b;border-radius:10px;padding:12px 16px;font-size:.9rem;margin-bottom:18px}
+  .hasil{display:none;background:#0b241c;color:#fff;border-radius:14px;padding:26px;margin:22px 0;text-align:center}
+  .hasil .skor{font-size:3.2rem;font-weight:800;color:var(--emas2)}
+  .hasil .rinci{font-size:.95rem;opacity:.9;margin-top:6px}
+  .hasil .koreksi{text-align:left;margin-top:16px;font-size:.9rem;max-height:220px;overflow:auto;background:rgba(255,255,255,.07);border-radius:8px;padding:12px}
+  .aksi{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:18px}
+  .status{font-size:.88rem;text-align:center;margin-top:12px;color:var(--hijau2);font-weight:600}
+  footer{text-align:center;background:#071f17;color:#cfd8d2;padding:26px 6%;font-size:.88rem}
+  footer a{color:var(--emas2)}
+  @media(max-width:700px){.hero h1{font-size:1.5rem}.uji{padding:20px}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="brand">📗 Durussullughoh X SCU</div>
+  <ul>
+    <li><a href="index.html">Beranda</a></li>
+    <li><a href="index.html#about">Tentang</a></li>
+    <li><a href="index.html#toc">Daftar Bab</a></li>
+    <li><a href="index.html#author">Penulis</a></li>
+    <li><a href="respon-pembaca.html">✍️ Respon Pembaca</a></li>
+  </ul>
+</nav>
+
+<div class="hero" id="top">
+  <span class="label">Pertemuan 5 • Bab 2</span>
+  <h1><span class="ar">الْأَوْزَان</span> (Al-Awzan):<br>Pengenalan Pola Kata Kerja (Wazan Fi'il)</h1>
+  <p>Memahami "DNA" kata dalam bahasa Arab: mengenal konsep wazan (timbangan), membedakan huruf asli dan huruf ziyadah, serta mengenal pola dasar fi'il tsulatsi mujarrad dan mazid.</p>
+  <div class="btns">
+    <a class="btn btn-emas" href="#sub1">Mulai Membaca ↓</a>
+    <a class="btn btn-garis" href="4.html">← Pertemuan 4</a>
+    <a class="btn btn-garis" href="index.html">← Daftar Bab</a>
+    <a class="btn btn-emas" href="6.html">Pertemuan 6 →</a>
+  </div>
+</div>
+
+<div class="wrap">
+
+<h2 class="sec">Pendahuluan</h2>
+<p>Jika pada Pertemuan 1–4 santri belajar tentang <em>apa</em> itu kata sifat dan perbandingan, maka mulai Pertemuan 5 ini santri diajak menyelami <em>bagaimana</em> kata-kata dalam bahasa Arab dibentuk. Bahasa Arab adalah bahasa yang sangat sistematis; hampir semua kata terbentuk dari pola-pola tetap yang disebut <strong>الْأَوْزَان (Al-Awzan)</strong> atau <strong>timbangan kata</strong>.</p>
+<p>Memahami wazan ibarat memiliki "kunci master" untuk membuka makna ribuan kata Arab. Dengan mengetahui wazan, santri bisa menebak makna sebuah kata yang belum pernah dilihat sebelumnya, mengetahui asal-usul kata (akar kata), dan memahami hubungan makna antar kata yang serumpun. Inilah kekuatan ilmu <em>Sharaf</em> (morfologi) yang menjadi fondasi kefasihan berbahasa Arab.</p>
+<p>Pertemuan 5 ini berfokus pada <strong>pengenalan konsep wazan</strong>, membedakan huruf asli dan huruf tambahan, serta mengenal pola-pola dasar fi'il. Pertemuan 6 nanti akan mendalami wazan-wazan fi'il mazid secara lebih rinci beserta perubahan maknanya.</p>
+
+<div class="video">
+  <div class="play">▶️</div>
+  <h3>Video: Mengenal الأوزان — Kunci Membaca Ribuan Kata Arab</h3>
+  <p>Simak video ini untuk memahami bagaimana satu akar kata bisa melahirkan puluhan kata dengan makna yang saling berkaitan.</p>
+  <small>Sumber: YouTube / Kanal Pendidikan PP Abi Center</small>
+</div>
+
+<div class="box box-kunci">
+  <h4>🔑 Konsep Kunci</h4>
+  <p><strong>الْوَزْنُ (Wazan):</strong> Pola atau timbangan kata yang digunakan untuk mengukur struktur kata Arab. Kata kuncinya adalah <span class="ar">فَعَلَ</span> (fa'ala).</p>
+  <p><strong>الْحُرُوْفُ الْأَصْلِيَّةُ (Huruf Asli):</strong> Huruf-huruf pembentuk akar kata. Untuk fi'il tsulatsi, disebut <span class="ar">فَاءُ الْفِعْلِ</span> (huruf 1), <span class="ar">عَيْنُ الْفِعْلِ</span> (huruf 2), dan <span class="ar">لَامُ الْفِعْلِ</span> (huruf 3).</p>
+  <p><strong>الْحُرُوْفُ الزَّائِدَةُ (Huruf Ziyadah):</strong> Huruf tambahan yang dimasukkan ke dalam akar kata untuk mengubah atau menambah makna. Ada 10 huruf yang dikumpulkan dalam kata <span class="ar">سَأَلْتُمُونِيهَا</span>.</p>
+  <p><strong>الْمُجَرَّدُ وَ الْمَزِيْدُ:</strong> <em>Mujarrad</em> = kata yang hanya terdiri dari huruf asli. <em>Mazid</em> = kata yang huruf aslinya ditambahi huruf ziyadah.</p>
+</div>
+
+<div class="box box-kasus">
+  <h4>📖 Studi Kasus 5: "Satu Akar, Tiga Makna"</h4>
+  <p>Perhatikan tiga kata berikut: <span class="ar">دَرَسَ</span> (belajar), <span class="ar">دَرَّسَ</span> (mengajar), dan <span class="ar">دَارَسَ</span> (saling belajar/berdiskusi). Ketiganya memiliki akar kata yang sama: <span class="ar">د - ر - س</span>. Namun, perbedaan wazan (pola) membuat maknanya berbeda:</p>
+  <ul>
+    <li><span class="ar">دَرَسَ</span> → Wazan <span class="ar">فَعَلَ</span> (Mujarrad): makna dasar "belajar".</li>
+    <li><span class="ar">دَرَّسَ</span> → Wazan <span class="ar">فَعَّلَ</span> (Mazid): makna "membuat orang lain belajar" = mengajar.</li>
+    <li><span class="ar">دَارَسَ</span> → Wazan <span class="ar">فَاعَلَ</span> (Mazid): makna "saling melakukan" = berdiskusi.</li>
+  </ul>
+  <p><strong>Pembelajaran:</strong> dengan memahami wazan, santri tidak perlu menghafal setiap kata secara terpisah. Cukup tahu akar katanya dan polanya, makna bisa ditebak secara logis.</p>
+</div>
+
+<div class="box box-dalil">
+  <h4>🕌 Dalil Al-Qur'an &amp; Hadits</h4>
+  <p class="ar" style="font-size:1.35rem;text-align:center">يَا أَيُّهَا الَّذِينَ آمَنُوا إِنْ جَاءَكُمْ فَاسِقٌ بِنَبَإٍ فَتَبَيَّنُوا</p>
+  <p style="text-align:center;font-size:.9rem">"Wahai orang-orang yang beriman! Jika seseorang yang fasik datang kepadamu membawa suatu berita, maka <strong>telitilah</strong> (tabayyanū) kebenarannya." (QS. Al-Ḥujurāt [49]: 6) — Kata <span class="ar">تَبَيَّنُوا</span> menggunakan wazan <span class="ar">تَفَعَّلَ</span> yang bermakna kesungguhan/berulang-ulang: "teliti dengan sungguh-sungguh".</p>
+  <p class="ar" style="font-size:1.35rem;text-align:center">وَإِذَا سَأَلَكَ عِبَادِي عَنِّي فَإِنِّي قَرِيبٌ ۖ أُجِيبُ دَعْوَةَ الدَّاعِ إِذَا دَعَانِ</p>
+  <p style="text-align:center;font-size:.9rem">"Dan apabila hamba-hamba-Ku bertanya kepadamu (Muhammad) tentang Aku, maka sesungguhnya Aku dekat. Aku <strong>mengabulkan</strong> (ujību) permohonan orang yang berdoa..." (QS. Al-Baqarah [2]: 186) — Kata <span class="ar">أُجِيبُ</span> menggunakan wazan <span class="ar">أَفْعَلَ</span> yang bermakna "menjadikan/mengakibatkan" → membuat sesuatu terkabul.</p>
+</div>
+
+<h2 class="sec" id="sub1">5.1 Landasan Teoretis: Apa itu Wazan?</h2>
+<p>Dalam ilmu <strong>Sharaf</strong> (morfologi Arab), <strong>الْوَزْنُ</strong> adalah pola baku yang digunakan para ulama untuk menyeragamkan bentuk kata. Analogi paling mudah: jika bahasa Indonesia menggunakan "imbuhan" (me-, ber-, di-, -kan), bahasa Arab menggunakan <em>perubahan pola internal</em> (wazan) untuk mengubah makna.</p>
+<p>Kata kunci semua wazan fi'il adalah <span class="ar">فَعَلَ</span> (fa-'a-la). Huruf <span class="ar">ف</span> (fa) mewakili huruf pertama akar kata, <span class="ar">ع</span> ('ain) mewakili huruf kedua, dan <span class="ar">ل</span> (lam) mewakili huruf ketiga. Contoh: kata <span class="ar">كَتَبَ</span> (kataba) → <span class="ar">كَ</span> = ف, <span class="ar">ت</span> = ع, <span class="ar">ب</span> = ل. Maka wazannya adalah <span class="ar">فَعَلَ</span>.</p>
+
+<h3>5.1.1 Huruf Asli vs. Huruf Ziyadah</h3>
+<p>Setiap kata Arab terdiri dari <strong>huruf asli</strong> (minimal 3 untuk fi'il) dan boleh ditambah <strong>huruf ziyadah</strong> (tambahan). Para ulama merumuskan 10 huruf ziyadah dalam satu kata mudah hafal:</p>
+<div class="box box-tips">
+  <h4>💡 Mantra Huruf Ziyadah: سَأَلْتُمُونِيهَا (Sa-altumūnīhā)</h4>
+  <p style="font-size:1.1rem;text-align:center" class="ar">س - أ - ل - ت - م - و - ن - ي - ه - ا</p>
+  <p>Jika sebuah huruf dalam kata Arab <em>bukan</em> bagian dari 10 huruf ini, maka ia adalah <strong>huruf asli</strong>. Sebaliknya, huruf-huruf ini seringkali (tidak selalu) merupakan huruf tambahan yang membentuk wazan mazid.</p>
+</div>
+
+<h2 class="sec">5.2 Fi'il Tsulatsi Mujarrad (Pola Dasar)</h2>
+<p>Fi'il tsulatsi mujarrad adalah kata kerja yang terdiri dari 3 huruf asli tanpa tambahan. Meskipun "hanya" 3 huruf, ia memiliki 6 pola dasar (bab) yang berbeda harakatnya, yang mempengaruhi makna:</p>
+
+<table>
+  <tr><th>Bab</th><th>Pola (Mudhari')</th><th>Contoh Madhi</th><th>Arti</th><th>Makna Umum</th></tr>
+  <tr><td>1</td><td class="ar">يَفْعُلُ</td><td class="ar">نَصَرَ - يَنْصُرُ</td><td>menolong</td><td>Transitif aktif</td></tr>
+  <tr><td>2</td><td class="ar">يَفْعِلُ</td><td class="ar">ضَرَبَ - يَضْرِبُ</td><td>memukul</td><td>Transitif aktif</td></tr>
+  <tr><td>3</td><td class="ar">يَفْعَلُ</td><td class="ar">فَتَحَ - يَفْتَحُ</td><td>membuka</td><td>Transitif aktif</td></tr>
+  <tr><td>4</td><td class="ar">يَفْعُلُ</td><td class="ar">قَرَأَ - يَقْرَأُ</td><td>membaca</td><td>Transitif (huruf 'ain illat)</td></tr>
+  <tr><td>5</td><td class="ar">يَفْعِلُ</td><td class="ar">حَسِبَ - يَحْسِبُ</td><td>mengira</td><td>Transitif (perasaan pikiran)</td></tr>
+  <tr><td>6</td><td class="ar">يَفْعُلُ</td><td class="ar">كَرُمَ - يَكْرُمُ</td><td>mulia</td><td>Intransitif (sifat tetap)</td></tr>
+</table>
+<p style="font-size:.9rem;color:#5a6b62"><strong>Catatan:</strong> Bab 1-3 adalah yang paling umum. Bab 6 khusus untuk fi'il yang bermakna sifat tetap (seperti mulia, indah, berani) dan lazimnya menghasilkan isim tafdhil (seperti yang sudah dipelajari di Pertemuan 3-4!).</p>
+
+<h2 class="sec">5.3 Pengenalan Fi'il Mazid (Pola Tambahan)</h2>
+<p>Fi'il mazid adalah fi'il yang huruf aslinya ditambahi satu, dua, atau tiga huruf ziyadah. Penambahan ini <strong>mengubah atau menambah makna</strong> dari fi'il aslinya. Berikut adalah 10 wazan fi'il mazid yang paling umum dan wajib dikenali:</p>
+
+<table>
+  <tr><th>No</th><th>Wazan (Madhi)</th><th>Pola Huruf Ziyadah</th><th>Contoh</th><th>Perubahan Makna</th></tr>
+  <tr><td>1</td><td class="ar">أَفْعَلَ</td><td>Hamzah di awal</td><td class="ar">أَكْرَمَ</td><td>Kausatif: "memuliakan" (dari كَرُمَ)</td></tr>
+  <tr><td>2</td><td class="ar">فَعَّلَ</td><td>Tasydid 'ain</td><td class="ar">دَرَّسَ</td><td>Intensif/Kausatif: "mengajar" (dari دَرَسَ)</td></tr>
+  <tr><td>3</td><td class="ar">فَاعَلَ</td><td>Alif setelah fa</td><td class="ar">قَاتَلَ</td><td>Mutual/Reciprocal: "saling berperang" (dari قَتَلَ)</td></tr>
+  <tr><td>4</td><td class="ar">تَفَعَّلَ</td><td>Ta di awal + tasydid</td><td class="ar">تَعَلَّمَ</td><td>Usaha bersungguh-sungguh: "belajar" (dari عَلِمَ)</td></tr>
+  <tr><td>5</td><td class="ar">تَفَاعَلَ</td><td>Ta di awal + alif</td><td class="ar">تَقَاتَلَ</td><td>Mutual: "saling berperang" (dari قَتَلَ)</td></tr>
+  <tr><td>6</td><td class="ar">اِفْتَعَلَ</td><td>Hamzah wasal + ta</td><td class="ar">اجْتَمَعَ</td><td>Reflektif: "berkumpul" (dari جَمَعَ)</td></tr>
+  <tr><td>7</td><td class="ar">اِنْفَعَلَ</td><td>Hamzah wasal + nun</td><td class="ar">اِنْكَسَرَ</td><td>Pasif/reflektif: "pecah" (dari كَسَرَ)</td></tr>
+  <tr><td>8</td><td class="ar">اِفْعَلَّ</td><td>Hamzah wasal + tasydid lam</td><td class="ar">اِحْمَرَّ</td><td>Warna/cacat fisik: "menjadi merah" (dari حَمُرَ)</td></tr>
+  <tr><td>9</td><td class="ar">اِسْتَفْعَلَ</td><td>Hamzah wasal + sin + ta</td><td class="ar">اِسْتَخْرَجَ</td><td>Meminta/menganggap: "mengeluarkan" (dari خَرَجَ)</td></tr>
+  <tr><td>10</td><td class="ar">اِفْعَوْعَلَ</td><td>Wau + 'ain kedua</td><td class="ar">اِعْشَوْشَبَ</td><td>Bermakna "penuh dengan": "berumput lebat" (dari عَشَبَ)</td></tr>
+</table>
+
+<div class="box box-tips">
+  <h4>💡 Tips Menghafal 10 Wazan Mazid</h4>
+  <p>• Kelompokkan berdasarkan huruf tambahan: <strong>Hamzah</strong> (أَفْعَلَ), <strong>Tasydid</strong> (فَعَّلَ), <strong>Alif</strong> (فَاعَلَ), <strong>Ta</strong> (تَفَعَّلَ، تَفَاعَلَ، اِفْتَعَلَ), <strong>Nun</strong> (اِنْفَعَلَ), <strong>Sin+Ta</strong> (اِسْتَفْعَلَ).<br>
+  • Hafalkan satu contoh kata untuk setiap wazan: <span class="ar">أَكْرَمَ، دَرَّسَ، قَاتَلَ، تَعَلَّمَ، تَقَاتَلَ، اجْتَمَعَ، اِنْكَسَرَ، اِحْمَرَّ، اِسْتَغْفَرَ</span>.<br>
+  • Pahami bahwa wazan adalah "cetakan"; isi cetakannya adalah huruf asli (ف ع ل).</p>
+</div>
+
+<h2 class="sec">5.4 Manfaat Mempelajari Wazan</h2>
+<ul>
+  <li><strong>Mengetahui makna tambahan:</strong> Tanpa kamus, santri bisa menebak bahwa <span class="ar">أَجْلَسَ</span> berarti "mendudukkan" (kausatif dari <span class="ar">جَلَسَ</span>).</li>
+  <li><strong>Memudahkan hafalan kosakata:</strong> Mengelompokkan kata berdasarkan akar kata (misal: <span class="ar">ك ت ب</span> → <span class="ar">كَتَبَ، كَاتَبَ، كِتَابٌ، مَكْتَبٌ، كَاتِبٌ</span>).</li>
+  <li><strong>Mengetahui shighat (bentuk kata):</strong> Membedakan fi'il, isim fa'il, isim maf'ul, masdar, dll.</li>
+  <li><strong>Memahami kedalaman Al-Qur'an:</strong> Mengapa Allah menggunakan <span class="ar">تَبَيَّنُوا</span> (wazan tafa''ala) dan bukan <span class="ar">تَبِينُوا</span>? Karena tafa''ala bermakna "sungguh-sungguh dan berulang".</li>
+</ul>
+
+<h2 class="sec">5.5 Kesalahan Umum (الأخطاء الشائعة)</h2>
+<div class="box box-warna">
+  <h4>⚠️ Kesalahan yang Sering Terjadi</h4>
+  <table>
+    <tr><th>Salah ❌</th><th>Benar ✅</th><th>Penyebab</th></tr>
+    <tr><td>Mengira semua huruf dalam kata adalah huruf asli</td><td>Membedakan huruf asli dan ziyadah dengan mantra <span class="ar">سَأَلْتُمُونِيهَا</span></td><td>Tidak memahami konsep wazan</td></tr>
+    <tr><td>Mengartikan <span class="ar">أَكْرَمَ</span> sebagai "mulia"</td><td><span class="ar">أَكْرَمَ</span> = "memuliakan" (kausatif); yang mulia = <span class="ar">كَرُمَ</span></td><td>Tidak paham perubahan makna wazan أَفْعَلَ</td></tr>
+    <tr><td>Mengartikan <span class="ar">تَعَلَّمَ</span> sebagai "mengetahui"</td><td><span class="ar">تَعَلَّمَ</span> = "belajar" (proses); yang mengetahui = <span class="ar">عَلِمَ</span></td><td>Tidak paham wazan تَفَعَّلَ bermakna "usaha"</td></tr>
+    <tr><td>Mengira wazan hanya untuk fi'il</td><td>Wazan juga berlaku untuk isim (مَفْعَلٌ، فَاعِلٌ، dll.)</td><td>Pemahaman parsial tentang sharaf</td></tr>
+  </table>
+</div>
+
+<h2 class="sec">Kesimpulan</h2>
+<p>Pertemuan 5 telah meletakkan fondasi ilmu sharaf melalui topik <span class="ar">الْأَوْزَان</span>: (1) wazan adalah pola timbangan kata dengan kata kunci <span class="ar">فَعَلَ</span>; (2) setiap kata terdiri dari huruf asli (ف، ع، ل) dan boleh ditambah huruf ziyadah (10 huruf dalam <span class="ar">سَأَلْتُمُونِيهَا</span>); (3) fi'il tsulatsi mujarrad memiliki 6 bab dasar; (4) fi'il mazid memiliki 10 wazan populer yang masing-masing membawa perubahan makna spesifik (kausatif, intensif, mutual, reflektif, dll.); (5) memahami wazan adalah kunci untuk membuka ribuan kosakata Arab dan memahami kedalaman Al-Qur'an. Penguasaan konsep ini akan dilanjutkan di Pertemuan 6 dengan latihan mengidentifikasi wazan dan menerjemahkan makna tambahannya.</p>
+
+<h3>📚 Daftar Pustaka</h3>
+<ul>
+  <li>Ibnu 'Aqīl. (t.t.). <em>Syarḥu Ājurrūmiyyah</em>. Kairo: Muṣṭafā al-Bābī al-Ḥalabī.</li>
+  <li>Al-Ḥāsyimī, A. (1999). <em>Jāmi' ad-Durūs al-'Arabiyyah</em>. Beirut: al-Maktab al-Islāmī.</li>
+  <li>Imrithi. (t.t.). <em>Al-Imrithi fī 'Ilm al-Sharf</em> (Matan & Syarah).</li>
+  <li>Al-Fayyūmī, I., et al. (2009). <em>An-Naḥw al-Wāḍiḥ (Jilid 2)</em>. Kairo: Dār al-Ma'ārif.</li>
+  <li>Abdur Rahim, M. (2011). <em>Ad-Durūs al-Lughawiyyah</em>. Riyadh: Maktabah al-Malik Fahd.</li>
+  <li>Thomson, G. &amp; Martinot, T. (1999). <em>Arabic: An Essential Grammar</em>. London: Routledge.</li>
+  <li>Mardlotillah, U. (2026). <em>Durussullughoh X SCU</em>. PP Abi Center Press.</li>
+</ul>
+
+<div class="footnav">
+  <a class="btn btn-hijau" href="4.html">← Pertemuan 4</a>
+  <a class="btn btn-garis" style="border-color:var(--hijau);color:var(--hijau)" href="#top">↑ Ke Atas</a>
+  <a class="btn btn-garis" style="border-color:var(--hijau);color:var(--hijau)" href="index.html">📋 Daftar Bab</a>
+  <a class="btn btn-emas" href="6.html">Pertemuan 6: الأوزان (Lanjutan &amp; Latihan) →</a>
+</div>
+
+<!-- ================= UJI FORMATIF ================= -->
+<div class="uji" id="uji">
+  <h2>📋 Uji Formatif 5: الأوزان (Wazan Fi'il)</h2>
+  <p class="meta">📝 Bagian A: Pilihan Ganda (10 soal × 10 poin) &nbsp;|&nbsp; ✍️ Bagian B: Essay (5 soal × 20 poin)<br>
+  📚 Materi: Konsep wazan, huruf asli vs ziyadah, fi'il mujarrad & mazid, 10 wazan populer</p>
+
+  <div class="peringatan">⚠️ Mohon lengkapi semua data dan <strong>seluruh jawaban</strong> sebelum mengirim. Hasil akan dikirim sebagai email baru ke guru (PP Abi Center).</div>
+
+  <form id="formUji" onsubmit="return false;">
+    <fieldset>
+      <legend>📋 Data Peserta</legend>
+      <div class="field"><label>Nama Lengkap *</label><input type="text" id="dNama" required placeholder="Nama santri / peserta"></div>
+      <div class="field"><label>No. Absen / ID Santri</label><input type="text" id="dAbsen" placeholder="Contoh: X-SCU-07"></div>
+      <div class="field"><label>Kelas / Rombongan Belajar *</label><input type="text" id="dKelas" required placeholder="Contoh: X SCU – Kelompok A"></div>
+      <div class="field"><label>Kategori Peserta</label>
+        <select id="dKategori">
+          <option>Santri PP Abi Center</option><option>Siswa Sekolah</option><option>Umum / Pembelajar Mandiri</option><option>Guru / Musyrif</option>
+        </select>
+      </div>
+      <div class="field"><label>Tanggal Ujian *</label><input type="date" id="dTanggal" required></div>
+      <div class="field"><label>Asal Pesantren / Instansi</label><input type="text" id="dAsal" placeholder="Opsional"></div>
+    </fieldset>
+
+    <fieldset>
+      <legend>📋 Bagian A – Pilihan Ganda</legend>
+      <div class="q"><div class="tanya">1. Apa yang dimaksud dengan <em>Wazan</em> dalam ilmu sharaf?</div>
+        <label class="opsi"><input type="radio" name="pg1" value="a"> a. Pola atau timbangan struktur kata</label>
+        <label class="opsi"><input type="radio" name="pg1" value="b"> b. Arti dari sebuah kata</label>
+        <label class="opsi"><input type="radio" name="pg1" value="c"> c. Huruf tambahan dalam kata</label>
+        <label class="opsi"><input type="radio" name="pg1" value="d"> d. Harakat akhir kata</label></div>
+      <div class="q"><div class="tanya">2. Huruf asli fi'il tsulatsi secara berurutan disebut…</div>
+        <label class="opsi"><input type="radio" name="pg2" value="a"> a. Sin, Qaf, Ra</label>
+        <label class="opsi"><input type="radio" name="pg2" value="b"> b. Fa, 'Ain, Lam</label>
+        <label class="opsi"><input type="radio" name="pg2" value="c"> c. Alif, Ba, Ta</label>
+        <label class="opsi"><input type="radio" name="pg2" value="d"> d. Ha, Mim, Nun</label></div>
+      <div class="q"><div class="tanya">3. Wazan dari kata <span class="ar">كَاتَبَ</span> (saling menulis) adalah…</div>
+        <label class="opsi"><input type="radio" name="pg3" value="a"> a. <span class="ar">فَعَلَ</span></label>
+        <label class="opsi"><input type="radio" name="pg3" value="b"> b. <span class="ar">فَعَّلَ</span></label>
+        <label class="opsi"><input type="radio" name="pg3" value="c"> c. <span class="ar">فَاعَلَ</span></label>
+        <label class="opsi"><input type="radio" name="pg3" value="d"> d. <span class="ar">أَفْعَلَ</span></label></div>
+      <div class="q"><div class="tanya">4. Wazan dari kata <span class="ar">أَكْرَمَ</span> (memuliakan) adalah…</div>
+        <label class="opsi"><input type="radio" name="pg4" value="a"> a. <span class="ar">أَفْعَلَ</span></label>
+        <label class="opsi"><input type="radio" name="pg4" value="b"> b. <span class="ar">فَعَّلَ</span></label>
+        <label class="opsi"><input type="radio" name="pg4" value="c"> c. <span class="ar">فَاعَلَ</span></label>
+        <label class="opsi"><input type="radio" name="pg4" value="d"> d. <span class="ar">تَفَعَّلَ</span></label></div>
+      <div class="q"><div class="tanya">5. Wazan dari kata <span class="ar">تَعَلَّمَ</span> (belajar) adalah…</div>
+        <label class="opsi"><input type="radio" name="pg5" value="a"> a. <span class="ar">تَفَاعَلَ</span></label>
+        <label class="opsi"><input type="radio" name="pg5" value="b"> b. <span class="ar">تَفَعَّلَ</span></label>
+        <label class="opsi"><input type="radio" name="pg5" value="c"> c. <span class="ar">اِفْتَعَلَ</span></label>
+        <label class="opsi"><input type="radio" name="pg5" value="d"> d. <span class="ar">اِسْتَفْعَلَ</span></label></div>
+      <div class="q"><div class="tanya">6. Wazan dari kata <span class="ar">اِنْكَسَرَ</span> (pecah) adalah…</div>
+        <label class="opsi"><input type="radio" name="pg6" value="a"> a. <span class="ar">اِفْتَعَلَ</span></label>
+        <label class="opsi"><input type="radio" name="pg6" value="b"> b. <span class="ar">اِنْفَعَلَ</span></label>
+        <label class="opsi"><input type="radio" name="pg6" value="c"> c. <span class="ar">اِفْعَلَّ</span></label>
+        <label class="opsi"><input type="radio" name="pg6" value="d"> d. <span class="ar">اِسْتَفْعَلَ</span></label></div>
+      <div class="q"><div class="tanya">7. Wazan dari kata <span class="ar">اِسْتَغْفَرَ</span> (memohon ampun) adalah…</div>
+        <label class="opsi"><input type="radio" name="pg7" value="a"> a. <span class="ar">اِفْتَعَلَ</span></label>
+        <label class="opsi"><input type="radio" name="pg7" value="b"> b. <span class="ar">اِنْفَعَلَ</span></label>
+        <label class="opsi"><input type="radio" name="pg7" value="c"> c. <span class="ar">اِسْتَفْعَلَ</span></label>
+        <label class="opsi"><input type="radio" name="pg7" value="d"> d. <span class="ar">اِفْعَلَّ</span></label></div>
+      <div class="q"><div class="tanya">8. Manfaat utama mempelajari wazan adalah…</div>
+        <label class="opsi"><input type="radio" name="pg8" value="a"> a. Menghafal kamus Arab</label>
+        <label class="opsi"><input type="radio" name="pg8" value="b"> b. Mengetahui makna tambahan dan asal kata</label>
+        <label class="opsi"><input type="radio" name="pg8" value="c"> c. Menulis kaligrafi Arab</label>
+        <label class="opsi"><input type="radio" name="pg8" value="d"> d. Menerjemahkan bahasa Indonesia</label></div>
+      <div class="q"><div class="tanya">9. Huruf-huruf ziyadah dalam wazan fi'il dikumpulkan dalam kata…</div>
+        <label class="opsi"><input type="radio" name="pg9" value="a"> a. <span class="ar">بسملة</span></label>
+        <label class="opsi"><input type="radio" name="pg9" value="b"> b. <span class="ar">سَأَلْتُمُونِيهَا</span></label>
+        <label class="opsi"><input type="radio" name="pg9" value="c"> c. <span class="ar">الحمدلله</span></label>
+        <label class="opsi"><input type="radio" name="pg9" value="d"> d. <span class="ar">استغفرالله</span></label></div>
+      <div class="q"><div class="tanya">10. Wazan dari kata <span class="ar">دَرَّسَ</span> (mengajar) adalah…</div>
+        <label class="opsi"><input type="radio" name="pg10" value="a"> a. <span class="ar">فَعَلَ</span></label>
+        <label class="opsi"><input type="radio" name="pg10" value="b"> b. <span class="ar">فَعَّلَ</span></label>
+        <label class="opsi"><input type="radio" name="pg10" value="c"> c. <span class="ar">فَاعَلَ</span></label>
+        <label class="opsi"><input type="radio" name="pg10" value="d"> d. <span class="ar">أَفْعَلَ</span></label></div>
+    </fieldset>
+
+    <fieldset>
+      <legend>✍️ Bagian B – Essay</legend>
+      <div class="q"><div class="tanya">1. Jelaskan perbedaan antara <em>Fi'il Tsulatsi Mujarrad</em> dan <em>Fi'il Tsulatsi Mazid</em>, dan berikan masing-masing 3 contoh!</div>
+        <textarea name="essay1" rows="4" placeholder="Tuliskan jawaban Anda..."></textarea></div>
+      <div class="q"><div class="tanya">2. Sebutkan 10 huruf ziyadah yang terkumpul dalam kata <span class="ar">سَأَلْتُمُونِيهَا</span> dan jelaskan fungsinya dalam wazan!</div>
+        <textarea name="essay2" rows="4" placeholder="Tuliskan jawaban Anda..."></textarea></div>
+      <div class="q"><div class="tanya">3. Buatlah tabel 5 wazan fi'il mazid (أَفْعَلَ، فَعَّلَ، فَاعَلَ، تَفَعَّلَ، اِسْتَفْعَلَ) beserta contoh kata dan perubahan maknanya dari fi'il mujarrad-nya!</div>
+        <textarea name="essay3" rows="5" placeholder="Tuliskan jawaban Anda..."></textarea></div>
+      <div class="q"><div class="tanya">4. Analisis kata <span class="ar">تَبَيَّنُوا</span> dalam QS. Al-Ḥujurāt: 6! Sebutkan akar katanya, wazannya, dan mengapa Allah menggunakan wazan tersebut (bukan wazan mujarrad)?</div>
+        <textarea name="essay4" rows="4" placeholder="Tuliskan jawaban Anda..."></textarea></div>
+      <div class="q"><div class="tanya">5. Tentukan wazan dari 5 kata berikut dan jelaskan makna tambahannya: (a) <span class="ar">أَجْلَسَ</span> (b) <span class="ar">اِنْطَلَقَ</span> (c) <span class="ar">اِحْمَرَّ</span> (d) <span class="ar">تَقَاتَلَ</span> (e) <span class="ar">اِسْتَخْرَجَ</span></div>
+        <textarea name="essay5" rows="4" placeholder="Tuliskan jawaban Anda..."></textarea></div>
+    </fieldset>
+
+    <div class="hasil" id="panelHasil">
+      <div class="skor" id="skorAngka">0</div>
+      <div class="rinci" id="skorRinci">Bagian A (PG): 0/100 | Bagian B (Essay): dinilai guru (maks 100)</div>
+      <div class="koreksi" id="koreksi"></div>
+    </div>
+
+    <div class="aksi">
+      <button type="button" class="btn btn-emas" onclick="kirimJawaban()">✉️ Kirim Jawaban &amp; Lihat Hasil</button>
+      <button type="button" class="btn btn-hijau" onclick="unduhPDF()">📥 Unduh PDF Lengkap</button>
+      <button type="button" class="btn btn-hijau" onclick="unduhSkor()">📊 Unduh Skor Saja</button>
+      <button type="button" class="btn btn-garis" style="border-color:var(--hijau);color:var(--hijau)" onclick="emailDosen()">✉️ Kirim Email Guru (mailto)</button>
+      <button type="button" class="btn btn-merah" onclick="mulaiUlang()">🔄 Mulai Ulang</button>
+    </div>
+    <div class="status" id="status"></div>
+  </form>
+</div>
+
+</div>
+
+<footer>
+  © 2026 Utami Mardlotillah, S.Ak — PP Abi Center |
+  📧 <a href="mailto:utamimardlotillah@gmail.com">utamimardlotillah@gmail.com</a> |
+  <a href="index.html">Kembali ke Beranda</a>
+</footer>
+
+<script>
+/* ============ UJI FORMATIF 5 — Durussullughoh X SCU ============
+   Email tujuan: utamimardlotillah@gmail.com (via formSubmit.co,
+   template "table" => setiap kiriman menjadi email baru yang rapi).
+   Catatan: kirim pertama kali memicu email AKTIVASI dari
+   FormSubmit ke inbox email di atas — klik link aktivasi sekali. */
+const EMAIL = "utamimardlotillah@gmail.com";
+const KUNCI = {pg1:"a",pg2:"b",pg3:"c",pg4:"a",pg5:"b",pg6:"b",pg7:"c",pg8:"b",pg9:"b",pg10:"b"};
+const TEKS_PG = {
+ pg1:"Pola atau timbangan struktur kata", pg2:"Fa, 'Ain, Lam", pg3:"فَاعَلَ",
+ pg4:"أَفْعَلَ", pg5:"تَفَعَّلَ", pg6:"اِنْفَعَلَ", pg7:"اِسْتَفْعَلَ",
+ pg8:"Mengetahui makna tambahan dan asal kata", pg9:"سَأَلْتُمُونِيهَا", pg10:"فَعَّلَ"
+};
+const TEKS_ESSAY = {
+ essay1:"Perbedaan Fi'il Mujarrad vs Mazid + 3 contoh masing-masing",
+ essay2:"10 huruf ziyadah dalam سَأَلْتُمُونِيهَا + fungsinya",
+ essay3:"Tabel 5 wazan mazid + contoh + perubahan makna",
+ essay4:"Analisis kata تَبَيَّنُوا (QS. Al-Hujurat: 6)",
+ essay5:"Tentukan wazan 5 kata + makna tambahannya"
+};
+
+function ambilData(){
+  return {
+    Nama: v("dNama"), NIS: v("dAbsen"), Kelas: v("dKelas"),
+    Kategori: v("dKategori"), Tanggal: v("dTanggal"), Asal: v("dAsal")
+  };
+}
+function v(id){const e=document.getElementById(id);return e?e.value.trim():"";}
+function radio(nm){const e=document.querySelector(`input[name="${nm}"]:checked`);return e?e.value:"";}
+
+function validasi(){
+  const d = ambilData();
+  if(!d.Nama || !d.Kelas || !d.Tanggal){ alert("⚠️ Lengkapi data peserta: Nama, Kelas, dan Tanggal."); document.getElementById("dNama").focus(); return null; }
+  const pg = {};
+  for(let i=1;i<=10;i++){ pg["pg"+i]=radio("pg"+i); if(!pg["pg"+i]){ alert("⚠️ Bagian A belum lengkap (soal PG "+i+")."); return null; } }
+  const es = {};
+  for(let i=1;i<=5;i++){ const t=document.querySelector(`textarea[name="essay${i}"]`); if(!t.value.trim()){ alert("⚠️ Bagian B belum lengkap (essay "+i+")."); t.focus(); return null; } es["essay"+i]=t.value.trim(); }
+  return {d,pg,es};
+}
+
+function hitung(pg){
+  let benar=0, detail=[];
+  for(let i=1;i<=10;i++){
+    const ok = pg["pg"+i]===KUNCI["pg"+i];
+    if(ok) benar++;
+    detail.push({no:i, jawaban:pg["pg"+i], kunci:KUNCI["pg"+i], ok});
+  }
+  return {benar, skorPG: benar*10, detail};
+}
+
+function tampilkanHasil(res){
+  const p=document.getElementById("panelHasil");
+  document.getElementById("skorAngka").textContent = res.skorPG;
+  document.getElementById("skorRinci").textContent =
+    `Bagian A (PG): ${res.skorPG}/100 (${res.benar}/10 benar) | Bagian B (Essay): dinilai guru (maks 100) | Nilai akhir = PG + Essay`;
+  document.getElementById("koreksi").innerHTML =
+    "<strong>Koreksi Bagian A:</strong><br>" + res.detail.map(x=>
+      `Soal ${x.no}: ${x.ok?"✅ benar":"❌ salah (kunci: "+x.kunci+")"}`).join("<br>");
+  p.style.display="block";
+  p.scrollIntoView({behavior:"smooth"});
+  localStorage.setItem("uf5_hasil", JSON.stringify(res));
+}
+
+function payload(res){
+  const d=res.d, p=hitung(res.pg);
+  const body = {_subject:`Hasil Uji Formatif Pertemuan 5 (الأوزان) — ${d.Nama}`, _template:"table", _captcha:"false",
+    "Nama":d.Nama,"NIS/ID":d.NIS||"-","Kelas":d.Kelas,"Kategori":d.Kategori,"Tanggal":d.Tanggal,"Asal":d.Asal||"-",
+    "Skor PG":p.skorPG+"/100","Jumlah Benar PG":p.benar+"/10"};
+  for(let i=1;i<=10;i++) body["PG"+i]=res.pg["pg"+i]+" (kunci: "+KUNCI["pg"+i]+")";
+  for(let i=1;i<=5;i++) body["Essay"+i]=res.es["essay"+i];
+  return body;
+}
+
+async function kirimJawaban(){
+  const res = validasi(); if(!res) return;
+  const p = hitung(res.pg); tampilkanHasil(p);
+  const st=document.getElementById("status");
+  st.textContent="⏳ Mengirim jawaban ke email guru...";
+  try{
+    const r = await fetch(`https://formsubmit.co/ajax/${EMAIL}`,{
+      method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},
+      body:JSON.stringify(payload(res))
+    });
+    if(r.ok){ st.textContent="✅ Jawaban terkirim ke "+EMAIL+". Terima kasih!"; }
+    else throw new Error();
+  }catch(e){
+    st.textContent="⚠️ Gagal mengirim. Pastikan koneksi internet, atau gunakan tombol 'Kirim Email Guru (mailto)'. Hasil tetap tersimpan di halaman ini.";
+  }
+}
+
+function ringkasTeks(res){
+  const p=hitung(res.pg); let t="HASIL UJI FORMATIF 5 — الأوزان (Wazan Fi'il) — Durussullughoh X SCU\n"+"=".repeat(68)+"\n";
+  const d=res.d;
+  t+=`Nama: ${d.Nama}\nNIS/ID: ${d.NIS}\nKelas: ${d.Kelas}\nKategori: ${d.Kategori}\nTanggal: ${d.Tanggal}\nAsal: ${d.Asal}\n\n`;
+  t+=`SKOR BAGIAN A (PG): ${p.skorPG}/100  (${p.benar}/10 benar)\n`;
+  t+=`SKOR BAGIAN B (Essay): dinilai guru (maks 100)\n\nJAWABAN PG:\n`;
+  for(let i=1;i<=10;i++) t+=`  PG${i}: ${res.pg["pg"+i]}  (kunci: ${KUNCI["pg"+i]})\n`;
+  t+="\nJAWABAN ESSAY:\n";
+  for(let i=1;i<=5;i++) t+=`  Essay${i}: ${res.es["essay"+i]}\n`;
+  return t;
+}
+
+function unduhPDF(){
+  const res=validasi(); if(!res) return;
+  const w=window.open("","_blank");
+  w.document.write(`<html dir="ltr"><head><meta charset="utf-8"><title>Uji Formatif 5 — ${res.d.Nama}</title>
+  <style>body{font-family:Georgia,serif;padding:28px;color:#222}h1{color:#0b3d2e}table{border-collapse:collapse;width:100%;margin:12px 0}
+  td,th{border:1px solid #999;padding:7px;font-size:13px}th{background:#0b3d2e;color:#fff}.ar{font-family:'Amiri',serif;font-size:17px}
+  @media print{button{display:none}}</style></head><body>
+  <h1>📗 Durussullughoh X SCU — Uji Formatif Pertemuan 5: <span class="ar">الْأَوْزَان (Wazan Fi'il)</span></h1>
+  <table><tr><th>Nama</th><td>${res.d.Nama}</td><th>NIS/ID</th><td>${res.d.NIS||"-"}</td></tr>
+  <tr><th>Kelas</th><td>${res.d.Kelas}</td><th>Kategori</th><td>${res.d.Kategori}</td></tr>
+  <tr><th>Tanggal</th><td>${res.d.Tanggal}</td><th>Asal</th><td>${res.d.Asal||"-"}</td></tr></table>
+  <h3>Bagian A — Pilihan Ganda</h3><table><tr><th>No</th><th>Jawaban</th><th>Kunci</th><th>Skor</th></tr>
+  ${hitung(res.pg).detail.map(x=>`<tr><td>${x.no}</td><td>${x.jawaban}</td><td>${x.kunci}</td><td>${x.ok?10:0}</td></tr>`).join("")}
+  <tr><th colspan="3">Total PG</th><th>${hitung(res.pg).skorPG}/100</th></tr></table>
+  <h3>Bagian B — Essay (dinilai guru)</h3>
+  ${[1,2,3,4,5].map(i=>`<p><strong>${i}. ${TEKS_ESSAY["essay"+i]}</strong><br>${res.es["essay"+i]}</p>`).join("")}
+  <p style="margin-top:24px;color:#555">Nilai akhir = PG + Essay (maks 200 → dikonversi guru). Kirim ke: ${EMAIL}</p>
+  <button onclick="window.print()">🖨️ Cetak / Simpan PDF</button></body></html>`);
+  w.document.close();
+}
+
+function unduhSkor(){
+  const res=validasi(); if(!res) return;
+  const blob=new Blob([ringkasTeks(res)],{type:"text/plain;charset=utf-8"});
+  const a=document.createElement("a");
+  a.href=URL.createObjectURL(blob);
+  a.download=`Skor_UjiFormatif5_${res.d.Nama.replace(/\s+/g,"_")}.txt`;
+  a.click();
+}
+
+function emailDosen(){
+  const res=validasi(); if(!res) return;
+  const t=ringkasTeks(res);
+  window.location.href=`mailto:${EMAIL}?subject=${encodeURIComponent("Hasil Uji Formatif 5 (الأوزان) — "+res.d.Nama)}&body=${encodeURIComponent(t)}`;
+}
+
+function mulaiUlang(){
+  if(!confirm("Reset seluruh jawaban dan hasil?")) return;
+  document.getElementById("formUji").reset();
+  document.getElementById("panelHasil").style.display="none";
+  document.getElementById("status").textContent="";
+  localStorage.removeItem("uf5_hasil");
+}
+
+/* restore hasil terakhir */
+window.addEventListener("load",()=>{
+  const s=localStorage.getItem("uf5_hasil");
+  if(s){ const p=document.getElementById("panelHasil"); p.style.display="block";
+    const r=JSON.parse(s);
+    document.getElementById("skorAngka").textContent=r.skorPG;
+    document.getElementById("skorRinci").textContent=`Hasil terakhir: Bagian A (PG): ${r.skorPG}/100 | Essay dinilai guru`;
+    document.getElementById("koreksi").innerHTML="<strong>Koreksi Bagian A:</strong><br>"+r.detail.map(x=>`Soal ${x.no}: ${x.ok?"✅":"❌ (kunci "+x.kunci+")"}`).join("<br>");
+  }
+});
+</script>
+</body>
+</html>

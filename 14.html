@@ -1,0 +1,740 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ujian Tengah Semester (UTS) — Durussullughoh X SCU</title>
+<meta name="description" content="Ujian Tengah Semester (UTS) buku Durussullughoh X SCU: Materi Bab 1-13 (Pertemuan 1-13) dengan 5 jenis soal.">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{--hijau:#0b3d2e;--hijau2:#14532d;--emas:#c9a227;--emas2:#e7c65b;--krem:#faf6ec;--teks:#22302a}
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Plus Jakarta Sans',sans-serif;color:var(--teks);background:var(--krem);line-height:1.7}
+  .ar{font-family:'Amiri',serif;font-size:1.15em;direction:rtl;unicode-bidi:isolate}
+  nav{position:sticky;top:0;background:var(--hijau);color:#fff;display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center;padding:13px 6%;z-index:50;box-shadow:0 2px 12px rgba(0,0,0,.25)}
+  nav .brand{font-weight:800}
+  nav ul{display:flex;flex-wrap:wrap;gap:15px;list-style:none}
+  nav a{color:#fff;text-decoration:none;font-size:.9rem;opacity:.9}
+  nav a:hover{color:var(--emas2)}
+  .hero{background:linear-gradient(135deg,var(--hijau),var(--hijau2) 60%,#1b6b46);color:#fff;padding:56px 6%}
+  .hero .label{display:inline-block;background:var(--emas);color:var(--hijau);font-weight:800;border-radius:20px;padding:4px 16px;margin-bottom:14px}
+  .hero h1{font-size:2.1rem;line-height:1.25;margin-bottom:10px}
+  .hero h1 .ar{font-size:1.4em}
+  .hero p{max-width:760px;opacity:.92}
+  .hero .btns{margin-top:22px}
+  .btn{display:inline-block;text-decoration:none;font-weight:700;border-radius:30px;padding:11px 24px;margin:4px 6px 4px 0;font-size:.92rem;transition:.2s;border:none;cursor:pointer}
+  .btn-emas{background:var(--emas);color:var(--hijau)}
+  .btn-emas:hover{background:var(--emas2)}
+  .btn-garis{border:2px solid #fff;color:#fff}
+  .btn-garis:hover{background:#fff;color:var(--hijau)}
+  .btn-hijau{background:var(--hijau);color:#fff}
+  .btn-hijau:hover{background:var(--hijau2)}
+  .btn-merah{background:#a33;color:#fff}
+  .wrap{padding:48px 6%;max-width:1050px;margin:0 auto}
+  h2.sec{color:var(--hijau);font-size:1.7rem;border-bottom:3px solid var(--emas);display:inline-block;padding-bottom:6px;margin:34px 0 16px}
+  h2.sec:first-child{margin-top:0}
+  h3{color:var(--hijau2);margin:22px 0 10px;font-size:1.2rem}
+  p{margin-bottom:12px}
+  ul,ol{margin:0 0 14px 22px}
+  li{margin-bottom:6px}
+  .box{border-radius:12px;padding:20px 24px;margin:20px 0;box-shadow:0 5px 16px rgba(11,61,46,.08)}
+  .box-info{background:#f0f5ff;border-left:6px solid #2b5fb0}
+  .box-info h4{color:#2b5fb0;margin-bottom:8px}
+  .uji{background:#fff;border-radius:16px;box-shadow:0 8px 26px rgba(11,61,46,.12);padding:34px;margin-top:40px}
+  .uji h2{color:var(--hijau);text-align:center;font-size:1.5rem}
+  .uji .meta{text-align:center;color:#5a6b62;font-size:.9rem;margin-bottom:22px}
+  fieldset{border:2px solid #dfe8e2;border-radius:12px;padding:20px;margin-bottom:26px}
+  legend{font-weight:800;color:var(--hijau2);padding:0 10px}
+  .field{margin-bottom:14px}
+  .field label{display:block;font-weight:600;margin-bottom:5px;font-size:.92rem}
+  .field input,.field select,.field textarea{width:100%;padding:10px 12px;border:1.5px solid #cfd8d2;border-radius:8px;font:inherit;background:#fbfdfb}
+  .field input:focus,.field textarea:focus,.field select:focus{outline:none;border-color:var(--emas)}
+  .q{border-bottom:1px dashed #e3e0d5;padding:14px 4px}
+  .q:last-child{border-bottom:none}
+  .q .tanya{font-weight:600;margin-bottom:8px}
+  .q .opsi{display:block;font-weight:400;padding:5px 8px;border-radius:6px;cursor:pointer}
+  .q .opsi:hover{background:#f3f7f2}
+  .q .opsi input{width:auto;margin-right:8px}
+  .peringatan{background:#fff7e0;border:1.5px solid #e7c65b;border-radius:10px;padding:12px 16px;font-size:.9rem;margin-bottom:18px}
+  .hasil{display:none;background:#0b241c;color:#fff;border-radius:14px;padding:26px;margin:22px 0;text-align:center}
+  .hasil .skor{font-size:3.2rem;font-weight:800;color:var(--emas2)}
+  .hasil .rinci{font-size:.95rem;opacity:.9;margin-top:6px}
+  .hasil .koreksi{text-align:left;margin-top:16px;font-size:.9rem;max-height:220px;overflow:auto;background:rgba(255,255,255,.07);border-radius:8px;padding:12px}
+  .aksi{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:18px}
+  .status{font-size:.88rem;text-align:center;margin-top:12px;color:var(--hijau2);font-weight:600}
+  .jodohkan-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:10px 0}
+  .jodohkan-item{display:flex;align-items:center;gap:8px;padding:8px;background:#f8f6ef;border-radius:6px}
+  .jodohkan-item select{flex:1;padding:6px;border:1px solid #cfd8d2;border-radius:4px}
+  footer{text-align:center;background:#071f17;color:#cfd8d2;padding:26px 6%;font-size:.88rem}
+  footer a{color:var(--emas2)}
+  @media(max-width:700px){.hero h1{font-size:1.5rem}.uji{padding:20px}.jodohkan-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="brand">📗 Durussullughoh X SCU</div>
+  <ul>
+    <li><a href="index.html">Beranda</a></li>
+    <li><a href="index.html#about">Tentang</a></li>
+    <li><a href="index.html#toc">Daftar Bab</a></li>
+    <li><a href="index.html#author">Penulis</a></li>
+    <li><a href="respon-pembaca.html">✍️ Respon Pembaca</a></li>
+  </ul>
+</nav>
+
+<div class="hero" id="top">
+  <span class="label">Ujian Tengah Semester (UTS)</span>
+  <h1><span class="ar">الاختبار النصفي</span><br>Ujian Tengah Semester — Bab 1-13</h1>
+  <p>Ujian komprehensif mencakup materi Pertemuan 1-13: الأوصاف (Kata Sifat), أسماء التفضيل (Isim Tafdhil), الأوزان (Wazan Fi'il), الأشكال (Bentuk & Bangun), الفعل المضارع (Fi'il Mudhari'), dan فعل الأمر (Fi'il Amr).</p>
+  <div class="btns">
+    <a class="btn btn-emas" href="#uji">Mulai Ujian ↓</a>
+    <a class="btn btn-garis" href="index.html">← Kembali ke Daftar Bab</a>
+  </div>
+</div>
+
+<div class="wrap">
+
+<div class="box box-info">
+  <h4>📋 Informasi Ujian</h4>
+  <p><strong>Materi:</strong> Bab 1-13 (Pertemuan 1-13)</p>
+  <p><strong>Jumlah Soal:</strong> 60 soal (20 PG + 10 PG Kompleks + 5 Benar/Salah + 5 Menjodohkan + 20 Essay)</p>
+  <p><strong>Waktu:</strong> 120 menit</p>
+  <p><strong>Bobot Nilai:</strong> PG (10 poin/soal), PG Kompleks (10 poin/soal), Benar/Salah (10 poin/soal), Menjodohkan (10 poin/soal), Essay (20 poin/soal)</p>
+  <p><strong>Total Nilai Maksimal:</strong> 800 poin</p>
+</div>
+
+<!-- ================= UJIAN TENGAH SEMESTER ================= -->
+<div class="uji" id="uji">
+  <h2>📝 Ujian Tengah Semester (UTS) — Durussullughoh X SCU</h2>
+  <p class="meta">📚 Materi: Bab 1-13 (Pertemuan 1-13) | ⏱️ Waktu: 120 menit | 📊 Total: 60 soal</p>
+
+  <div class="peringatan">⚠️ Mohon lengkapi semua data dan <strong>seluruh jawaban</strong> sebelum mengirim. Hasil akan dikirim sebagai email baru ke guru (PP Abi Center).</div>
+
+  <form id="formUjian" onsubmit="return false;">
+    <fieldset>
+      <legend>📋 Data Peserta</legend>
+      <div class="field"><label>Nama Lengkap *</label><input type="text" id="dNama" required placeholder="Nama santri / peserta"></div>
+      <div class="field"><label>No. Absen / ID Santri</label><input type="text" id="dAbsen" placeholder="Contoh: X-SCU-07"></div>
+      <div class="field"><label>Kelas / Rombongan Belajar *</label><input type="text" id="dKelas" required placeholder="Contoh: X SCU – Kelompok A"></div>
+      <div class="field"><label>Kategori Peserta</label>
+        <select id="dKategori">
+          <option>Santri PP Abi Center</option><option>Siswa Sekolah</option><option>Umum / Pembelajar Mandiri</option><option>Guru / Musyrif</option>
+        </select>
+      </div>
+      <div class="field"><label>Tanggal Ujian *</label><input type="date" id="dTanggal" required></div>
+      <div class="field"><label>Asal Pesantren / Instansi</label><input type="text" id="dAsal" placeholder="Opsional"></div>
+    </fieldset>
+
+    <!-- BAGIAN A: PILIHAN GANDA (20 SOAL) -->
+    <fieldset>
+      <legend>📋 Bagian A – Pilihan Ganda (20 soal × 10 poin)</legend>
+      <p style="font-size:.9rem;color:#5a6b62;margin-bottom:14px">Pilih satu jawaban yang paling tepat.</p>
+      
+      <div class="q"><div class="tanya">1. Kata sifat dalam bahasa Arab disebut…</div>
+        <label class="opsi"><input type="radio" name="pg1" value="a"> a. مَوْصُوْفٌ</label>
+        <label class="opsi"><input type="radio" name="pg1" value="b"> b. نَعْتٌ / صِفَةٌ</label>
+        <label class="opsi"><input type="radio" name="pg1" value="c"> c. مُبْتَدَأٌ</label>
+        <label class="opsi"><input type="radio" name="pg1" value="d"> d. خَبَرٌ</label></div>
+
+      <div class="q"><div class="tanya">2. Syarat mutabaqah antara na'at dan maushuf ada…</div>
+        <label class="opsi"><input type="radio" name="pg2" value="a"> a. 2 syarat</label>
+        <label class="opsi"><input type="radio" name="pg2" value="b"> b. 3 syarat</label>
+        <label class="opsi"><input type="radio" name="pg2" value="c"> c. 4 syarat</label>
+        <label class="opsi"><input type="radio" name="pg2" value="d"> d. 5 syarat</label></div>
+
+      <div class="q"><div class="tanya">3. Bentuk muannats dari <span class="ar">أَحْمَرُ</span> adalah…</div>
+        <label class="opsi"><input type="radio" name="pg3" value="a"> a. <span class="ar">أَحْمَرَةٌ</span></label>
+        <label class="opsi"><input type="radio" name="pg3" value="b"> b. <span class="ar">حَمْرَاءُ</span></label>
+        <label class="opsi"><input type="radio" name="pg3" value="c"> c. <span class="ar">حُمْرَةٌ</span></label>
+        <label class="opsi"><input type="radio" name="pg3" value="d"> d. <span class="ar">أَحْمَرِيَّةٌ</span></label></div>
+
+      <div class="q"><div class="tanya">4. Isim tafdhil dari fi'il <span class="ar">كَرُمَ</span> adalah…</div>
+        <label class="opsi"><input type="radio" name="pg4" value="a"> a. <span class="ar">كَرِيْمٌ</span></label>
+        <label class="opsi"><input type="radio" name="pg4" value="b"> b. <span class="ar">أَكْرَمُ</span></label>
+        <label class="opsi"><input type="radio" name="pg4" value="c"> c. <span class="ar">مُكْرَمٌ</span></label>
+        <label class="opsi"><input type="radio" name="pg4" value="d"> d. <span class="ar">إِكْرَامٌ</span></label></div>
+
+      <div class="q"><div class="tanya">5. Pola dasar isim tafdhil untuk mudzakkar adalah…</div>
+        <label class="opsi"><input type="radio" name="pg5" value="a"> a. <span class="ar">فَاعِلٌ</span></label>
+        <label class="opsi"><input type="radio" name="pg5" value="b"> b. <span class="ar">مَفْعُولٌ</span></label>
+        <label class="opsi"><input type="radio" name="pg5" value="c"> c. <span class="ar">أَفْعَلُ</span></label>
+        <label class="opsi"><input type="radio" name="pg5" value="d"> d. <span class="ar">فَعِيْلٌ</span></label></div>
+
+      <div class="q"><div class="tanya">6. Huruf-huruf ziyadah dalam wazan fi'il dikumpulkan dalam kata…</div>
+        <label class="opsi"><input type="radio" name="pg6" value="a"> a. <span class="ar">بسملة</span></label>
+        <label class="opsi"><input type="radio" name="pg6" value="b"> b. <span class="ar">سَأَلْتُمُونِيهَا</span></label>
+        <label class="opsi"><input type="radio" name="pg6" value="c"> c. <span class="ar">الحمدلله</span></label>
+        <label class="opsi"><input type="radio" name="pg6" value="d"> d. <span class="ar">استغفرالله</span></label></div>
+
+      <div class="q"><div class="tanya">7. Wazan dari kata <span class="ar">تَعَلَّمَ</span> adalah…</div>
+        <label class="opsi"><input type="radio" name="pg7" value="a"> a. <span class="ar">تَفَاعَلَ</span></label>
+        <label class="opsi"><input type="radio" name="pg7" value="b"> b. <span class="ar">تَفَعَّلَ</span></label>
+        <label class="opsi"><input type="radio" name="pg7" value="c"> c. <span class="ar">اِفْتَعَلَ</span></label>
+        <label class="opsi"><input type="radio" name="pg7" value="d"> d. <span class="ar">اِسْتَفْعَلَ</span></label></div>
+
+      <div class="q"><div class="tanya">8. Bangun segi empat dalam bahasa Arab disebut…</div>
+        <label class="opsi"><input type="radio" name="pg8" value="a"> a. <span class="ar">مُثَلَّثٌ</span></label>
+        <label class="opsi"><input type="radio" name="pg8" value="b"> b. <span class="ar">مُرَبَّعٌ</span></label>
+        <label class="opsi"><input type="radio" name="pg8" value="c"> c. <span class="ar">دَائِرَةٌ</span></label>
+        <label class="opsi"><input type="radio" name="pg8" value="d"> d. <span class="ar">مُسْتَطِيْلٌ</span></label></div>
+
+      <div class="q"><div class="tanya">9. Fi'il mudhari' adalah kata kerja yang menunjukkan waktu…</div>
+        <label class="opsi"><input type="radio" name="pg9" value="a"> a. Lampau</label>
+        <label class="opsi"><input type="radio" name="pg9" value="b"> b. Sekarang dan akan datang</label>
+        <label class="opsi"><input type="radio" name="pg9" value="c"> c. Perintah</label>
+        <label class="opsi"><input type="radio" name="pg9" value="d"> d. Larangan</label></div>
+
+      <div class="q"><div class="tanya">10. Tanda fi'il mudhari' yang marfu' adalah…</div>
+        <label class="opsi"><input type="radio" name="pg10" value="a"> a. Fathah</label>
+        <label class="opsi"><input type="radio" name="pg10" value="b"> b. Kasrah</label>
+        <label class="opsi"><input type="radio" name="pg10" value="c"> c. Dhammah</label>
+        <label class="opsi"><input type="radio" name="pg10" value="d"> d. Sukun</label></div>
+
+      <div class="q"><div class="tanya">11. Fi'il amr dari <span class="ar">كَتَبَ</span> adalah…</div>
+        <label class="opsi"><input type="radio" name="pg11" value="a"> a. <span class="ar">يَكْتُبُ</span></label>
+        <label class="opsi"><input type="radio" name="pg11" value="b"> b. <span class="ar">اُكْتُبْ</span></label>
+        <label class="opsi"><input type="radio" name="pg11" value="c"> c. <span class="ar">كَاتِبٌ</span></label>
+        <label class="opsi"><input type="radio" name="pg11" value="d"> d. <span class="ar">مَكْتُوبٌ</span></label></div>
+
+      <div class="q"><div class="tanya">12. Sifat yang bermakna kiasan disebut…</div>
+        <label class="opsi"><input type="radio" name="pg12" value="a"> a. صِفَةٌ حَقِيْقِيَّةٌ</label>
+        <label class="opsi"><input type="radio" name="pg12" value="b"> b. صِفَةٌ مَجَازِيَّةٌ</label>
+        <label class="opsi"><input type="radio" name="pg12" value="c"> c. صِفَةٌ مُشْتَقَّةٌ</label>
+        <label class="opsi"><input type="radio" name="pg12" value="d"> d. صِفَةٌ جَامِدَةٌ</label></div>
+
+      <div class="q"><div class="tanya">13. Isim tafdhil dari <span class="ar">حَسُنَ</span> adalah…</div>
+        <label class="opsi"><input type="radio" name="pg13" value="a"> a. <span class="ar">أَحْسَنُ</span></label>
+        <label class="opsi"><input type="radio" name="pg13" value="b"> b. <span class="ar">حَسِيْنٌ</span></label>
+        <label class="opsi"><input type="radio" name="pg13" value="c"> c. <span class="ar">مَحْسُوْنٌ</span></label>
+        <label class="opsi"><input type="radio" name="pg13" value="d"> d. <span class="ar">تَحْسِيْنٌ</span></label></div>
+
+      <div class="q"><div class="tanya">14. Wazan <span class="ar">أَفْعَلَ</span> umumnya bermakna…</div>
+        <label class="opsi"><input type="radio" name="pg14" value="a"> a. Kausatif (menjadikan)</label>
+        <label class="opsi"><input type="radio" name="pg14" value="b"> b. Intensif (bertubi-tubi)</label>
+        <label class="opsi"><input type="radio" name="pg14" value="c"> c. Mutual/saling</label>
+        <label class="opsi"><input type="radio" name="pg14" value="d"> d. Pasif/reflektif</label></div>
+
+      <div class="q"><div class="tanya">15. Lingkaran dalam bahasa Arab disebut…</div>
+        <label class="opsi"><input type="radio" name="pg15" value="a"> a. <span class="ar">مُثَلَّثٌ</span></label>
+        <label class="opsi"><input type="radio" name="pg15" value="b"> b. <span class="ar">مُرَبَّعٌ</span></label>
+        <label class="opsi"><input type="radio" name="pg15" value="c"> c. <span class="ar">دَائِرَةٌ</span></label>
+        <label class="opsi"><input type="radio" name="pg15" value="d"> d. <span class="ar">مُسْتَطِيْلٌ</span></label></div>
+
+      <div class="q"><div class="tanya">16. Fi'il mudhari' yang didahului <span class="ar">لَمْ</span> menjadi…</div>
+        <label class="opsi"><input type="radio" name="pg16" value="a"> a. Marfu'</label>
+        <label class="opsi"><input type="radio" name="pg16" value="b"> b. Manshub</label>
+        <label class="opsi"><input type="radio" name="pg16" value="c"> c. Majzum</label>
+        <label class="opsi"><input type="radio" name="pg16" value="d"> d. Majrur</label></div>
+
+      <div class="q"><div class="tanya">17. Fi'il amr untuk <span class="ar">أَنْتَ</span> (laki-laki) dari <span class="ar">ذَهَبَ</span> adalah…</div>
+        <label class="opsi"><input type="radio" name="pg17" value="a"> a. <span class="ar">اِذْهَبْ</span></label>
+        <label class="opsi"><input type="radio" name="pg17" value="b"> b. <span class="ar">اِذْهَبِيْ</span></label>
+        <label class="opsi"><input type="radio" name="pg17" value="c"> c. <span class="ar">يَذْهَبُ</span></label>
+        <label class="opsi"><input type="radio" name="pg17" value="d"> d. <span class="ar">ذَاهِبٌ</span></label></div>
+
+      <div class="q"><div class="tanya">18. Kalimat <span class="ar">بُيُوْتٌ جَدِيْدَةٌ</span> menggunakan sifat untuk…</div>
+        <label class="opsi"><input type="radio" name="pg18" value="a"> a. Mufrad mudzakkar</label>
+        <label class="opsi"><input type="radio" name="pg18" value="b"> b. Mutsanna</label>
+        <label class="opsi"><input type="radio" name="pg18" value="c"> c. Jama' taksir non-akil</label>
+        <label class="opsi"><input type="radio" name="pg18" value="d"> d. Jama' mudzakkar salim</label></div>
+
+      <div class="q"><div class="tanya">19. Wazan dari kata <span class="ar">اِسْتَغْفَرَ</span> adalah…</div>
+        <label class="opsi"><input type="radio" name="pg19" value="a"> a. <span class="ar">اِفْتَعَلَ</span></label>
+        <label class="opsi"><input type="radio" name="pg19" value="b"> b. <span class="ar">اِنْفَعَلَ</span></label>
+        <label class="opsi"><input type="radio" name="pg19" value="c"> c. <span class="ar">اِسْتَفْعَلَ</span></label>
+        <label class="opsi"><input type="radio" name="pg19" value="d"> d. <span class="ar">اِفْعَلَّ</span></label></div>
+
+      <div class="q"><div class="tanya">20. Segitiga dalam bahasa Arab disebut…</div>
+        <label class="opsi"><input type="radio" name="pg20" value="a"> a. <span class="ar">مُثَلَّثٌ</span></label>
+        <label class="opsi"><input type="radio" name="pg20" value="b"> b. <span class="ar">مُرَبَّعٌ</span></label>
+        <label class="opsi"><input type="radio" name="pg20" value="c"> c. <span class="ar">دَائِرَةٌ</span></label>
+        <label class="opsi"><input type="radio" name="pg20" value="d"> d. <span class="ar">مُسْتَطِيْلٌ</span></label></div>
+    </fieldset>
+
+    <!-- BAGIAN B: PILIHAN GANDA KOMPLEKS (10 SOAL) -->
+    <fieldset>
+      <legend>📋 Bagian B – Pilihan Ganda Kompleks (10 soal × 10 poin)</legend>
+      <p style="font-size:.9rem;color:#5a6b62;margin-bottom:14px">Pilih <strong>semua jawaban yang benar</strong> (bisa lebih dari satu).</p>
+
+      <div class="q"><div class="tanya">1. Manakah yang termasuk syarat mutabaqah na'at dan maushuf? (Pilih semua yang benar)</div>
+        <label class="opsi"><input type="checkbox" name="pgk1" value="a"> a. I'rab (harakat akhir)</label>
+        <label class="opsi"><input type="checkbox" name="pgk1" value="b"> b. Ta'rif dan tanwir</label>
+        <label class="opsi"><input type="checkbox" name="pgk1" value="c"> c. Ta'nits (jenis kelamin)</label>
+        <label class="opsi"><input type="checkbox" name="pgk1" value="d"> d. Ta'dad (jumlah)</label></div>
+
+      <div class="q"><div class="tanya">2. Manakah yang termasuk sifat warna dengan pola <span class="ar">أَفْعَلُ/فَعْلَاءُ</span>? (Pilih semua yang benar)</div>
+        <label class="opsi"><input type="checkbox" name="pgk2" value="a"> a. <span class="ar">أَحْمَرُ/حَمْرَاءُ</span></label>
+        <label class="opsi"><input type="checkbox" name="pgk2" value="b"> b. <span class="ar">أَخْضَرُ/خَضْرَاءُ</span></label>
+        <label class="opsi"><input type="checkbox" name="pgk2" value="c"> c. <span class="ar">كَبِيْرٌ/كَبِيْرَةٌ</span></label>
+        <label class="opsi"><input type="checkbox" name="pgk2" value="d"> d. <span class="ar">أَزْرَقُ/زَرْقَاءُ</span></label></div>
+
+      <div class="q"><div class="tanya">3. Manakah yang termasuk fi'il yang bisa dibentuk isim tafdhil? (Pilih semua yang benar)</div>
+        <label class="opsi"><input type="checkbox" name="pgk3" value="a"> a. <span class="ar">كَرُمَ</span></label>
+        <label class="opsi"><input type="checkbox" name="pgk3" value="b"> b. <span class="ar">حَسُنَ</span></label>
+        <label class="opsi"><input type="checkbox" name="pgk3" value="c"> c. <span class="ar">كَانَ</span></label>
+        <label class="opsi"><input type="checkbox" name="pgk3" value="d"> d. <span class="ar">جَمُلَ</span></label></div>
+
+      <div class="q"><div class="tanya">4. Manakah yang termasuk huruf ziyadah? (Pilih semua yang benar)</div>
+        <label class="opsi"><input type="checkbox" name="pgk4" value="a"> a. <span class="ar">س</span></label>
+        <label class="opsi"><input type="checkbox" name="pgk4" value="b"> b. <span class="ar">أ</span></label>
+        <label class="opsi"><input type="checkbox" name="pgk4" value="c"> c. <span class="ar">ب</span></label>
+        <label class="opsi"><input type="checkbox" name="pgk4" value="d"> d. <span class="ar">ت</span></label></div>
+
+      <div class="q"><div class="tanya">5. Manakah yang termasuk wazan fi'il mazid? (Pilih semua yang benar)</div>
+        <label class="opsi"><input type="checkbox" name="pgk5" value="a"> a. <span class="ar">أَفْعَلَ</span></label>
+        <label class="opsi"><input type="checkbox" name="pgk5" value="b"> b. <span class="ar">فَعَّلَ</span></label>
+        <label class="opsi"><input type="checkbox" name="pgk5" value="c"> c. <span class="ar">فَعَلَ</span></label>
+        <label class="opsi"><input type="checkbox" name="pgk5" value="d"> d. <span class="ar">اِسْتَفْعَلَ</span></label></div>
+
+      <div class="q"><div class="tanya">6. Manakah yang termasuk bangun datar? (Pilih semua yang benar)</div>
+        <label class="opsi"><input type="checkbox" name="pgk6" value="a"> a. <span class="ar">مُثَلَّثٌ</span></label>
+        <label class="opsi"><input type="checkbox" name="pgk6" value="b"> b. <span class="ar">مُرَبَّعٌ</span></label>
+        <label class="opsi"><input type="checkbox" name="pgk6" value="c"> c. <span class="ar">كُرَةٌ</span></label>
+        <label class="opsi"><input type="checkbox" name="pgk6" value="d"> d. <span class="ar">دَائِرَةٌ</span></label></div>
+
+      <div class="q"><div class="tanya">7. Manakah yang termasuk tanda fi'il mudhari'? (Pilih semua yang benar)</div>
+        <label class="opsi"><input type="checkbox" name="pgk7" value="a"> a. Dimulai dengan <span class="ar">أ</span></label>
+        <label class="opsi"><input type="checkbox" name="pgk7" value="b"> b. Dimulai dengan <span class="ar">ن</span></label>
+        <label class="opsi"><input type="checkbox" name="pgk7" value="c"> c. Dimulai dengan <span class="ar">ي</span></label>
+        <label class="opsi"><input type="checkbox" name="pgk7" value="d"> d. Dimulai dengan <span class="ar">ت</span></label></div>
+
+      <div class="q"><div class="tanya">8. Manakah yang termasuk fi'il amr? (Pilih semua yang benar)</div>
+        <label class="opsi"><input type="checkbox" name="pgk8" value="a"> a. <span class="ar">اُكْتُبْ</span></label>
+        <label class="opsi"><input type="checkbox" name="pgk8" value="b"> b. <span class="ar">يَكْتُبُ</span></label>
+        <label class="opsi"><input type="checkbox" name="pgk8" value="c"> c. <span class="ar">اِذْهَبْ</span></label>
+        <label class="opsi"><input type="checkbox" name="pgk8" value="d"> d. <span class="ar">كَتَبَ</span></label></div>
+
+      <div class="q"><div class="tanya">9. Manakah yang termasuk sifat haqiqi (nyata)? (Pilih semua yang benar)</div>
+        <label class="opsi"><input type="checkbox" name="pgk9" value="a"> a. <span class="ar">طَوِيْلٌ</span> (tinggi)</label>
+        <label class="opsi"><input type="checkbox" name="pgk9" value="b"> b. <span class="ar">أَحْمَرُ</span> (merah)</label>
+        <label class="opsi"><input type="checkbox" name="pgk9" value="c"> c. <span class="ar">يَوْمٌ طَوِيْلٌ</span> (hari yang melelahkan)</label>
+        <label class="opsi"><input type="checkbox" name="pgk9" value="d"> d. <span class="ar">نَظِيْفٌ</span> (bersih)</label></div>
+
+      <div class="q"><div class="tanya">10. Manakah yang termasuk bentuk jamak? (Pilih semua yang benar)</div>
+        <label class="opsi"><input type="checkbox" name="pgk10" value="a"> a. <span class="ar">مُسْلِمُوْنَ</span></label>
+        <label class="opsi"><input type="checkbox" name="pgk10" value="b"> b. <span class="ar">مُسْلِمَةٌ</span></label>
+        <label class="opsi"><input type="checkbox" name="pgk10" value="c"> c. <span class="ar">مُسْلِمَاتٌ</span></label>
+        <label class="opsi"><input type="checkbox" name="pgk10" value="d"> d. <span class="ar">مُسْلِمَانِ</span></label></div>
+    </fieldset>
+
+    <!-- BAGIAN C: BENAR/SALAH (5 SOAL) -->
+    <fieldset>
+      <legend>📋 Bagian C – Benar/Salah (5 soal × 10 poin)</legend>
+      <p style="font-size:.9rem;color:#5a6b62;margin-bottom:14px">Tentukan apakah pernyataan berikut Benar atau Salah.</p>
+
+      <div class="q"><div class="tanya">1. Na'at harus mengikuti maushuf dalam 4 hal: i'rab, ta'rif/tanwir, ta'nits, dan ta'dad.</div>
+        <label class="opsi"><input type="radio" name="bs1" value="benar"> Benar</label>
+        <label class="opsi"><input type="radio" name="bs1" value="salah"> Salah</label></div>
+
+      <div class="q"><div class="tanya">2. Isim tafdhil dari <span class="ar">خَيْرٌ</span> adalah <span class="ar">أَخْيَرٌ</span> yang mengikuti pola <span class="ar">أَفْعَلُ</span> secara sempurna.</div>
+        <label class="opsi"><input type="radio" name="bs2" value="benar"> Benar</label>
+        <label class="opsi"><input type="radio" name="bs2" value="salah"> Salah</label></div>
+
+      <div class="q"><div class="tanya">3. Wazan <span class="ar">فَعَلَ</span> adalah wazan fi'il mazid yang memiliki huruf ziyadah.</div>
+        <label class="opsi"><input type="radio" name="bs3" value="benar"> Benar</label>
+        <label class="opsi"><input type="radio" name="bs3" value="salah"> Salah</label></div>
+
+      <div class="q"><div class="tanya">4. Fi'il mudhari' yang didahului <span class="ar">لَنْ</span> menjadi manshub (berharakat fathah).</div>
+        <label class="opsi"><input type="radio" name="bs4" value="benar"> Benar</label>
+        <label class="opsi"><input type="radio" name="bs4" value="salah"> Salah</label></div>
+
+      <div class="q"><div class="tanya">5. Fi'il amr untuk <span class="ar">أَنْتِ</span> (perempuan) dari <span class="ar">كَتَبَ</span> adalah <span class="ar">اُكْتُبِيْ</span>.</div>
+        <label class="opsi"><input type="radio" name="bs5" value="benar"> Benar</label>
+        <label class="opsi"><input type="radio" name="bs5" value="salah"> Salah</label></div>
+    </fieldset>
+
+    <!-- BAGIAN D: MENJODOHKAN (5 SOAL) -->
+    <fieldset>
+      <legend>📋 Bagian D – Menjodohkan (5 soal × 10 poin)</legend>
+      <p style="font-size:.9rem;color:#5a6b62;margin-bottom:14px">Jodohkan istilah di kiri dengan definisi/pasangan yang tepat di kanan.</p>
+
+      <div class="q">
+        <div class="tanya">Pasangkan istilah berikut dengan definisinya:</div>
+        <div class="jodohkan-grid">
+          <div class="jodohkan-item">
+            <span class="ar">1. نَعْتٌ</span>
+            <select name="jodoh1">
+              <option value="">-- Pilih --</option>
+              <option value="a">Kata sifat yang menjelaskan</option>
+              <option value="b">Kata benda yang disifati</option>
+              <option value="c">Pola timbangan kata</option>
+              <option value="d">Kata kerja sekarang</option>
+              <option value="e">Kata kerja perintah</option>
+            </select>
+          </div>
+          <div class="jodohkan-item">
+            <span class="ar">2. مَوْصُوْفٌ</span>
+            <select name="jodoh2">
+              <option value="">-- Pilih --</option>
+              <option value="a">Kata sifat yang menjelaskan</option>
+              <option value="b">Kata benda yang disifati</option>
+              <option value="c">Pola timbangan kata</option>
+              <option value="d">Kata kerja sekarang</option>
+              <option value="e">Kata kerja perintah</option>
+            </select>
+          </div>
+          <div class="jodohkan-item">
+            <span class="ar">3. الْوَزْنُ</span>
+            <select name="jodoh3">
+              <option value="">-- Pilih --</option>
+              <option value="a">Kata sifat yang menjelaskan</option>
+              <option value="b">Kata benda yang disifati</option>
+              <option value="c">Pola timbangan kata</option>
+              <option value="d">Kata kerja sekarang</option>
+              <option value="e">Kata kerja perintah</option>
+            </select>
+          </div>
+          <div class="jodohkan-item">
+            <span class="ar">4. الْفِعْلُ الْمُضَارِعُ</span>
+            <select name="jodoh4">
+              <option value="">-- Pilih --</option>
+              <option value="a">Kata sifat yang menjelaskan</option>
+              <option value="b">Kata benda yang disifati</option>
+              <option value="c">Pola timbangan kata</option>
+              <option value="d">Kata kerja sekarang</option>
+              <option value="e">Kata kerja perintah</option>
+            </select>
+          </div>
+          <div class="jodohkan-item">
+            <span class="ar">5. فِعْلُ الْأَمْرِ</span>
+            <select name="jodoh5">
+              <option value="">-- Pilih --</option>
+              <option value="a">Kata sifat yang menjelaskan</option>
+              <option value="b">Kata benda yang disifati</option>
+              <option value="c">Pola timbangan kata</option>
+              <option value="d">Kata kerja sekarang</option>
+              <option value="e">Kata kerja perintah</option>
+            </select>
+          </div>
+        </div>
+      </div>
+    </fieldset>
+
+    <!-- BAGIAN E: ESSAY (20 SOAL) -->
+    <fieldset>
+      <legend>✍️ Bagian E – Essay (20 soal × 20 poin)</legend>
+      <p style="font-size:.9rem;color:#5a6b62;margin-bottom:14px">Jawablah pertanyaan berikut dengan jelas dan lengkap.</p>
+
+      <div class="q"><div class="tanya">1. Jelaskan pengertian na'at dan maushuf, serta sebutkan 4 syarat mutabaqah antara keduanya!</div>
+        <textarea name="essay1" rows="4" placeholder="Tuliskan jawaban Anda..."></textarea></div>
+
+      <div class="q"><div class="tanya">2. Buatlah 5 contoh kalimat Arab dengan pola maushuf + na'at untuk menggambarkan benda-benda di kelas Anda!</div>
+        <textarea name="essay2" rows="4" placeholder="Tuliskan jawaban Anda..."></textarea></div>
+
+      <div class="q"><div class="tanya">3. Jelaskan perbedaan sifat haqiqi dan sifat majazi, berikan masing-masing 3 contoh!</div>
+        <textarea name="essay3" rows="4" placeholder="Tuliskan jawaban Anda..."></textarea></div>
+
+      <div class="q"><div class="tanya">4. Apa yang dimaksud dengan isim tafdhil? Sebutkan polanya untuk mudzakkar dan muannats!</div>
+        <textarea name="essay4" rows="4" placeholder="Tuliskan jawaban Anda..."></textarea></div>
+
+      <div class="q"><div class="tanya">5. Sebutkan 7 syarat fi'il yang bisa dibentuk menjadi isim tafdhil!</div>
+        <textarea name="essay5" rows="4" placeholder="Tuliskan jawaban Anda..."></textarea></div>
+
+      <div class="q"><div class="tanya">6. Jelaskan 3 cara menyusun kalimat perbandingan dengan isim tafdhil, berikan masing-masing 2 contoh!</div>
+        <textarea name="essay6" rows="4" placeholder="Tuliskan jawaban Anda..."></textarea></div>
+
+      <div class="q"><div class="tanya">7. Buatlah tabel 10 fi'il tsulatsi mujarrad beserta isim tafdhil mudzakkar dan muannats-nya!</div>
+        <textarea name="essay7" rows="5" placeholder="Tuliskan jawaban Anda..."></textarea></div>
+
+      <div class="q"><div class="tanya">8. Apa yang dimaksud dengan wazan dalam ilmu sharaf? Jelaskan konsep huruf asli dan huruf ziyadah!</div>
+        <textarea name="essay8" rows="4" placeholder="Tuliskan jawaban Anda..."></textarea></div>
+
+      <div class="q"><div class="tanya">9. Sebutkan 10 huruf ziyadah yang terkumpul dalam kata <span class="ar">سَأَلْتُمُونِيهَا</span>!</div>
+        <textarea name="essay9" rows="4" placeholder="Tuliskan jawaban Anda..."></textarea></div>
+
+      <div class="q"><div class="tanya">10. Jelaskan perbedaan fi'il tsulatsi mujarrad dan fi'il tsulatsi mazid, berikan masing-masing 3 contoh!</div>
+        <textarea name="essay10" rows="4" placeholder="Tuliskan jawaban Anda..."></textarea></div>
+
+      <div class="q"><div class="tanya">11. Buatlah tabel 5 wazan fi'il mazid (أَفْعَلَ، فَعَّلَ، فَاعَلَ، تَفَعَّلَ، اِسْتَفْعَلَ) beserta contoh dan perubahan maknanya!</div>
+        <textarea name="essay11" rows="5" placeholder="Tuliskan jawaban Anda..."></textarea></div>
+
+      <div class="q"><div class="tanya">12. Sebutkan 5 bangun datar dalam bahasa Arab beserta artinya!</div>
+        <textarea name="essay12" rows="4" placeholder="Tuliskan jawaban Anda..."></textarea></div>
+
+      <div class="q"><div class="tanya">13. Jelaskan ciri-ciri fi'il mudhari' dan sebutkan 4 huruf yang menjadi tandanya!</div>
+        <textarea name="essay13" rows="4" placeholder="Tuliskan jawaban Anda..."></textarea></div>
+
+      <div class="q"><div class="tanya">14. Jelaskan perubahan i'rab fi'il mudhari' ketika didahului oleh: (a) huruf marfu', (b) huruf manshub, (c) huruf majzum!</div>
+        <textarea name="essay14" rows="4" placeholder="Tuliskan jawaban Anda..."></textarea></div>
+
+      <div class="q"><div class="tanya">15. Bagaimana cara membentuk fi'il amr dari fi'il mudhari'? Jelaskan dengan contoh!</div>
+        <textarea name="essay15" rows="4" placeholder="Tuliskan jawaban Anda..."></textarea></div>
+
+      <div class="q"><div class="tanya">16. Buatlah tabel shighat fi'il amr untuk 14 dhamir (أَنْتَ، أَنْتِ، أَنْتُمَا، dll.) dari fi'il <span class="ar">كَتَبَ</span>!</div>
+        <textarea name="essay16" rows="5" placeholder="Tuliskan jawaban Anda..."></textarea></div>
+
+      <div class="q"><div class="tanya">17. Terjemahkan ke bahasa Arab: "Rumah ini lebih besar dari rumah itu, tetapi rumah itu lebih indah."</div>
+        <textarea name="essay17" rows="3" placeholder="Tuliskan jawaban Anda..."></textarea></div>
+
+      <div class="q"><div class="tanya">18. Analisis kalimat berikut: <span class="ar">الطَّالِبُ الْمُجْتَهِدُ يَكْتُبُ الدَّرْسَ</span>. Sebutkan na'at, maushuf, fi'il mudhari', dan fa'il-nya!</div>
+        <textarea name="essay18" rows="3" placeholder="Tuliskan jawaban Anda..."></textarea></div>
+
+      <div class="q"><div class="tanya">19. Buatlah paragraf deskriptif singkat (5-7 kalimat) tentang "Kelas Kami" dengan menggunakan minimal 8 kata sifat dan 2 isim tafdhil!</div>
+        <textarea name="essay19" rows="5" placeholder="Tuliskan jawaban Anda..."></textarea></div>
+
+      <div class="q"><div class="tanya">20. Jelaskan perbedaan fi'il amr untuk laki-laki dan perempuan, berikan contoh dari fi'il <span class="ar">ذَهَبَ</span> dan <span class="ar">كَتَبَ</span>!</div>
+        <textarea name="essay20" rows="4" placeholder="Tuliskan jawaban Anda..."></textarea></div>
+    </fieldset>
+
+    <div class="hasil" id="panelHasil">
+      <div class="skor" id="skorAngka">0</div>
+      <div class="rinci" id="skorRinci">Bagian A-E: 0/800</div>
+      <div class="koreksi" id="koreksi"></div>
+    </div>
+
+    <div class="aksi">
+      <button type="button" class="btn btn-emas" onclick="kirimJawaban()">✉️ Kirim Jawaban & Lihat Hasil</button>
+      <button type="button" class="btn btn-hijau" onclick="unduhPDF()">📥 Unduh PDF Lengkap</button>
+      <button type="button" class="btn btn-hijau" onclick="unduhSkor()">📊 Unduh Skor Saja</button>
+      <button type="button" class="btn btn-garis" style="border-color:var(--hijau);color:var(--hijau)" onclick="emailDosen()">✉️ Kirim Email Guru (mailto)</button>
+      <button type="button" class="btn btn-merah" onclick="mulaiUlang()">🔄 Mulai Ulang</button>
+    </div>
+    <div class="status" id="status"></div>
+  </form>
+</div>
+
+</div>
+
+<footer>
+  © 2026 Utami Mardlotillah, S.Ak — PP Abi Center |
+  📧 <a href="mailto:utamimardlotillah@gmail.com">utamimardlotillah@gmail.com</a> |
+  <a href="index.html">Kembali ke Beranda</a>
+</footer>
+
+<script>
+/* ============ UJIAN TENGAH SEMESTER — Durussullughoh X SCU ============
+   Email tujuan: utamimardlotillah@gmail.com (via formSubmit.co,
+   template "table" => setiap kiriman menjadi email baru yang rapi).
+   Catatan: kirim pertama kali memicu email AKTIVASI dari
+   FormSubmit ke inbox email di atas — klik link aktivasi sekali. */
+const EMAIL = "utamimardlotillah@gmail.com";
+
+// Kunci Jawaban Bagian A (Pilihan Ganda)
+const KUNCI_PG = {
+  pg1:"b", pg2:"c", pg3:"b", pg4:"b", pg5:"c", pg6:"b", pg7:"b", pg8:"b",
+  pg9:"b", pg10:"c", pg11:"b", pg12:"b", pg13:"a", pg14:"a", pg15:"c",
+  pg16:"c", pg17:"a", pg18:"c", pg19:"c", pg20:"a"
+};
+
+// Kunci Jawaban Bagian B (Pilihan Ganda Kompleks)
+const KUNCI_PGK = {
+  pgk1:["a","b","c","d"], pgk2:["a","b","d"], pgk3:["a","b","d"],
+  pgk4:["a","b","d"], pgk5:["a","b","d"], pgk6:["a","b","d"],
+  pgk7:["a","b","c","d"], pgk8:["a","c"], pgk9:["a","b","d"], pgk10:["a","c","d"]
+};
+
+// Kunci Jawaban Bagian C (Benar/Salah)
+const KUNCI_BS = {bs1:"benar", bs2:"salah", bs3:"salah", bs4:"benar", bs5:"benar"};
+
+// Kunci Jawaban Bagian D (Menjodohkan)
+const KUNCI_JODOH = {jodoh1:"a", jodoh2:"b", jodoh3:"c", jodoh4:"d", jodoh5:"e"};
+
+function ambilData(){
+  return {
+    Nama: v("dNama"), NIS: v("dAbsen"), Kelas: v("dKelas"),
+    Kategori: v("dKategori"), Tanggal: v("dTanggal"), Asal: v("dAsal")
+  };
+}
+function v(id){const e=document.getElementById(id);return e?e.value.trim():"";}
+function radio(nm){const e=document.querySelector(`input[name="${nm}"]:checked`);return e?e.value:"";}
+function checkbox(nm){const e=document.querySelectorAll(`input[name="${nm}"]:checked`);return Array.from(e).map(x=>x.value);}
+
+function validasi(){
+  const d = ambilData();
+  if(!d.Nama || !d.Kelas || !d.Tanggal){ alert("⚠️ Lengkapi data peserta: Nama, Kelas, dan Tanggal."); return null; }
+  
+  // Validasi Bagian A
+  const pg = {};
+  for(let i=1;i<=20;i++){ pg["pg"+i]=radio("pg"+i); if(!pg["pg"+i]){ alert("⚠️ Bagian A belum lengkap (soal PG "+i+")."); return null; } }
+  
+  // Validasi Bagian B
+  const pgk = {};
+  for(let i=1;i<=10;i++){ pgk["pgk"+i]=checkbox("pgk"+i); if(pgk["pgk"+i].length===0){ alert("⚠️ Bagian B belum lengkap (soal PG Kompleks "+i+")."); return null; } }
+  
+  // Validasi Bagian C
+  const bs = {};
+  for(let i=1;i<=5;i++){ bs["bs"+i]=radio("bs"+i); if(!bs["bs"+i]){ alert("⚠️ Bagian C belum lengkap (soal Benar/Salah "+i+")."); return null; } }
+  
+  // Validasi Bagian D
+  const jodoh = {};
+  for(let i=1;i<=5;i++){ jodoh["jodoh"+i]=v("jodoh"+i); if(!jodoh["jodoh"+i]){ alert("⚠️ Bagian D belum lengkap (soal Menjodohkan "+i+")."); return null; } }
+  
+  // Validasi Bagian E
+  const es = {};
+  for(let i=1;i<=20;i++){ const t=document.querySelector(`textarea[name="essay${i}"]`); if(!t.value.trim()){ alert("⚠️ Bagian E belum lengkap (essay "+i+")."); t.focus(); return null; } es["essay"+i]=t.value.trim(); }
+  
+  return {d,pg,pgk,bs,jodoh,es};
+}
+
+function hitung(res){
+  let skorA=0, skorB=0, skorC=0, skorD=0;
+  let detailA=[], detailB=[], detailC=[], detailD=[];
+  
+  // Bagian A
+  for(let i=1;i<=20;i++){
+    const ok = res.pg["pg"+i]===KUNCI_PG["pg"+i];
+    if(ok) skorA+=10;
+    detailA.push({no:i, jawaban:res.pg["pg"+i], kunci:KUNCI_PG["pg"+i], ok});
+  }
+  
+  // Bagian B
+  for(let i=1;i<=10;i++){
+    const jawaban = res.pgk["pgk"+i].sort();
+    const kunci = KUNCI_PGK["pgk"+i].sort();
+    const ok = JSON.stringify(jawaban)===JSON.stringify(kunci);
+    if(ok) skorB+=10;
+    detailB.push({no:i, jawaban:jawaban.join(","), kunci:kunci.join(","), ok});
+  }
+  
+  // Bagian C
+  for(let i=1;i<=5;i++){
+    const ok = res.bs["bs"+i]===KUNCI_BS["bs"+i];
+    if(ok) skorC+=10;
+    detailC.push({no:i, jawaban:res.bs["bs"+i], kunci:KUNCI_BS["bs"+i], ok});
+  }
+  
+  // Bagian D
+  for(let i=1;i<=5;i++){
+    const ok = res.jodoh["jodoh"+i]===KUNCI_JODOH["jodoh"+i];
+    if(ok) skorD+=10;
+    detailD.push({no:i, jawaban:res.jodoh["jodoh"+i], kunci:KUNCI_JODOH["jodoh"+i], ok});
+  }
+  
+  const total = skorA+skorB+skorC+skorD;
+  return {skorA, skorB, skorC, skorD, total, detailA, detailB, detailC, detailD};
+}
+
+function tampilkanHasil(res){
+  const p=document.getElementById("panelHasil");
+  const h=hitung(res);
+  document.getElementById("skorAngka").textContent = h.total;
+  document.getElementById("skorRinci").textContent =
+    `A (PG): ${h.skorA}/200 | B (PG Kompleks): ${h.skorB}/100 | C (Benar/Salah): ${h.skorC}/50 | D (Menjodohkan): ${h.skorD}/50 | E (Essay): dinilai guru (maks 400)`;
+  
+  let koreksi = "<strong>Koreksi Bagian A (PG):</strong><br>";
+  h.detailA.forEach(x=>{ koreksi+=`Soal ${x.no}: ${x.ok?"✅":"❌ (kunci: "+x.kunci+")"}<br>`; });
+  koreksi += "<br><strong>Koreksi Bagian B (PG Kompleks):</strong><br>";
+  h.detailB.forEach(x=>{ koreksi+=`Soal ${x.no}: ${x.ok?"✅":"❌ (kunci: "+x.kunci+")"}<br>`; });
+  koreksi += "<br><strong>Koreksi Bagian C (Benar/Salah):</strong><br>";
+  h.detailC.forEach(x=>{ koreksi+=`Soal ${x.no}: ${x.ok?"✅":"❌ (kunci: "+x.kunci+")"}<br>`; });
+  koreksi += "<br><strong>Koreksi Bagian D (Menjodohkan):</strong><br>";
+  h.detailD.forEach(x=>{ koreksi+=`Soal ${x.no}: ${x.ok?"✅":"❌ (kunci: "+x.kunci+")"}<br>`; });
+  
+  document.getElementById("koreksi").innerHTML = koreksi;
+  p.style.display="block";
+  p.scrollIntoView({behavior:"smooth"});
+  localStorage.setItem("uts_hasil", JSON.stringify({res, h}));
+}
+
+function payload(res){
+  const d=res.d, h=hitung(res);
+  const body = {_subject:`Hasil UTS Durussullughoh X SCU — ${d.Nama}`, _template:"table", _captcha:"false",
+    "Nama":d.Nama,"NIS/ID":d.NIS||"-","Kelas":d.Kelas,"Kategori":d.Kategori,"Tanggal":d.Tanggal,"Asal":d.Asal||"-",
+    "Skor A (PG)":h.skorA+"/200","Skor B (PG Kompleks)":h.skorB+"/100","Skor C (Benar/Salah)":h.skorC+"/50",
+    "Skor D (Menjodohkan)":h.skorD+"/50","Total Objektif":h.total+"/400","Essay":"Dinilai guru (maks 400)"};
+  for(let i=1;i<=20;i++) body["PG"+i]=res.pg["pg"+i]+" (kunci: "+KUNCI_PG["pg"+i]+")";
+  for(let i=1;i<=10;i++) body["PGK"+i]=res.pgk["pgk"+i].join(",")+" (kunci: "+KUNCI_PGK["pgk"+i].join(",")+")";
+  for(let i=1;i<=5;i++) body["BS"+i]=res.bs["bs"+i]+" (kunci: "+KUNCI_BS["bs"+i]+")";
+  for(let i=1;i<=5;i++) body["JODOH"+i]=res.jodoh["jodoh"+i]+" (kunci: "+KUNCI_JODOH["jodoh"+i]+")";
+  for(let i=1;i<=20;i++) body["Essay"+i]=res.es["essay"+i];
+  return body;
+}
+
+async function kirimJawaban(){
+  const res = validasi(); if(!res) return;
+  const h = hitung(res); tampilkanHasil(res);
+  const st=document.getElementById("status");
+  st.textContent="⏳ Mengirim jawaban ke email guru...";
+  try{
+    const r = await fetch(`https://formsubmit.co/ajax/${EMAIL}`,{
+      method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},
+      body:JSON.stringify(payload(res))
+    });
+    if(r.ok){ st.textContent="✅ Jawaban terkirim ke "+EMAIL+". Terima kasih!"; }
+    else throw new Error();
+  }catch(e){
+    st.textContent="⚠️ Gagal mengirim. Pastikan koneksi internet, atau gunakan tombol 'Kirim Email Guru (mailto)'. Hasil tetap tersimpan di halaman ini.";
+  }
+}
+
+function ringkasTeks(res){
+  const h=hitung(res); let t="HASIL UJIAN TENGAH SEMESTER — Durussullughoh X SCU\n"+"=".repeat(68)+"\n";
+  const d=res.d;
+  t+=`Nama: ${d.Nama}\nNIS/ID: ${d.NIS}\nKelas: ${d.Kelas}\nKategori: ${d.Kategori}\nTanggal: ${d.Tanggal}\nAsal: ${d.Asal}\n\n`;
+  t+=`SKOR A (PG): ${h.skorA}/200\nSKOR B (PG Kompleks): ${h.skorB}/100\nSKOR C (Benar/Salah): ${h.skorC}/50\nSKOR D (Menjodohkan): ${h.skorD}/50\nTOTAL OBJEKTIF: ${h.total}/400\nSKOR E (Essay): dinilai guru (maks 400)\n\n`;
+  t+="JAWABAN PG:\n";
+  for(let i=1;i<=20;i++) t+=`  PG${i}: ${res.pg["pg"+i]}  (kunci: ${KUNCI_PG["pg"+i]})\n`;
+  t+="\nJAWABAN PG KOMPLEKS:\n";
+  for(let i=1;i<=10;i++) t+=`  PGK${i}: ${res.pgk["pgk"+i].join(",")}  (kunci: ${KUNCI_PGK["pgk"+i].join(",")})\n`;
+  t+="\nJAWABAN BENAR/SALAH:\n";
+  for(let i=1;i<=5;i++) t+=`  BS${i}: ${res.bs["bs"+i]}  (kunci: ${KUNCI_BS["bs"+i]})\n`;
+  t+="\nJAWABAN MENJODOHKAN:\n";
+  for(let i=1;i<=5;i++) t+=`  JODOH${i}: ${res.jodoh["jodoh"+i]}  (kunci: ${KUNCI_JODOH["jodoh"+i]})\n`;
+  t+="\nJAWABAN ESSAY:\n";
+  for(let i=1;i<=20;i++) t+=`  Essay${i}: ${res.es["essay"+i]}\n`;
+  return t;
+}
+
+function unduhPDF(){
+  const res=validasi(); if(!res) return;
+  const h=hitung(res);
+  const w=window.open("","_blank");
+  w.document.write(`<html dir="ltr"><head><meta charset="utf-8"><title>UTS — ${res.d.Nama}</title>
+  <style>body{font-family:Georgia,serif;padding:28px;color:#222}h1{color:#0b3d2e}table{border-collapse:collapse;width:100%;margin:12px 0}
+  td,th{border:1px solid #999;padding:7px;font-size:13px}th{background:#0b3d2e;color:#fff}.ar{font-family:'Amiri',serif;font-size:17px}
+  @media print{button{display:none}}</style></head><body>
+  <h1>📗 Durussullughoh X SCU — Ujian Tengah Semester</h1>
+  <table><tr><th>Nama</th><td>${res.d.Nama}</td><th>NIS/ID</th><td>${res.d.NIS||"-"}</td></tr>
+  <tr><th>Kelas</th><td>${res.d.Kelas}</td><th>Kategori</th><td>${res.d.Kategori}</td></tr>
+  <tr><th>Tanggal</th><td>${res.d.Tanggal}</td><th>Asal</th><td>${res.d.Asal||"-"}</td></tr></table>
+  <h3>Hasil Bagian Objektif</h3>
+  <table><tr><th>Bagian</th><th>Skor</th></tr>
+  <tr><td>A (Pilihan Ganda)</td><td>${h.skorA}/200</td></tr>
+  <tr><td>B (PG Kompleks)</td><td>${h.skorB}/100</td></tr>
+  <tr><td>C (Benar/Salah)</td><td>${h.skorC}/50</td></tr>
+  <tr><td>D (Menjodohkan)</td><td>${h.skorD}/50</td></tr>
+  <tr><th>Total Objektif</th><th>${h.total}/400</th></tr>
+  <tr><td>E (Essay)</td><td>Dinilai guru (maks 400)</td></tr></table>
+  <h3>Jawaban Essay</h3>
+  ${[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20].map(i=>`<p><strong>${i}.</strong><br>${res.es["essay"+i]}</p>`).join("")}
+  <p style="margin-top:24px;color:#555">Nilai akhir = Objektif + Essay (maks 800). Kirim ke: ${EMAIL}</p>
+  <button onclick="window.print()">🖨️ Cetak / Simpan PDF</button></body></html>`);
+  w.document.close();
+}
+
+function unduhSkor(){
+  const res=validasi(); if(!res) return;
+  const blob=new Blob([ringkasTeks(res)],{type:"text/plain;charset=utf-8"});
+  const a=document.createElement("a");
+  a.href=URL.createObjectURL(blob);
+  a.download=`Skor_UTS_${res.d.Nama.replace(/\s+/g,"_")}.txt`;
+  a.click();
+}
+
+function emailDosen(){
+  const res=validasi(); if(!res) return;
+  const t=ringkasTeks(res);
+  window.location.href=`mailto:${EMAIL}?subject=${encodeURIComponent("Hasil UTS Durussullughoh X SCU — "+res.d.Nama)}&body=${encodeURIComponent(t)}`;
+}
+
+function mulaiUlang(){
+  if(!confirm("Reset seluruh jawaban dan hasil?")) return;
+  document.getElementById("formUjian").reset();
+  document.getElementById("panelHasil").style.display="none";
+  document.getElementById("status").textContent="";
+  localStorage.removeItem("uts_hasil");
+}
+
+/* restore hasil terakhir */
+window.addEventListener("load",()=>{
+  const s=localStorage.getItem("uts_hasil");
+  if(s){ const p=document.getElementById("panelHasil"); p.style.display="block";
+    const {res,h}=JSON.parse(s);
+    document.getElementById("skorAngka").textContent=h.total;
+    document.getElementById("skorRinci").textContent=`Hasil terakhir: Total Objektif: ${h.total}/400 | Essay dinilai guru`;
+  }
+});
+</script>
+</body>
+</html>

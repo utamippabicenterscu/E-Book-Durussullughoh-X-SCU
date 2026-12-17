@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pertemuan 2: الأوصاف (Pengayaan &amp; Latihan) — Durussullughoh X SCU</title>
+<meta name="description" content="Materi Pertemuan 2 buku Durussullughoh X SCU: الأوصاف (Al-Ausaf) — pengayaan dan latihan kata sifat dalam bahasa Arab, disertai uji formatif.">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{--hijau:#0b3d2e;--hijau2:#14532d;--emas:#c9a227;--emas2:#e7c65b;--krem:#faf6ec;--teks:#22302a}
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Plus Jakarta Sans',sans-serif;color:var(--teks);background:var(--krem);line-height:1.7}
+  .ar{font-family:'Amiri',serif;font-size:1.15em;direction:rtl;unicode-bidi:isolate}
+  nav{position:sticky;top:0;background:var(--hijau);color:#fff;display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center;padding:13px 6%;z-index:50;box-shadow:0 2px 12px rgba(0,0,0,.25)}
+  nav .brand{font-weight:800}
+  nav ul{display:flex;flex-wrap:wrap;gap:15px;list-style:none}
+  nav a{color:#fff;text-decoration:none;font-size:.9rem;opacity:.9}
+  nav a:hover{color:var(--emas2)}
+  .hero{background:linear-gradient(135deg,var(--hijau),var(--hijau2) 60%,#1b6b46);color:#fff;padding:56px 6%}
+  .hero .label{display:inline-block;background:var(--emas);color:var(--hijau);font-weight:800;border-radius:20px;padding:4px 16px;margin-bottom:14px}
+  .hero h1{font-size:2.1rem;line-height:1.25;margin-bottom:10px}
+  .hero h1 .ar{font-size:1.4em}
+  .hero p{max-width:760px;opacity:.92}
+  .hero .btns{margin-top:22px}
+  .btn{display:inline-block;text-decoration:none;font-weight:700;border-radius:30px;padding:11px 24px;margin:4px 6px 4px 0;font-size:.92rem;transition:.2s;border:none;cursor:pointer}
+  .btn-emas{background:var(--emas);color:var(--hijau)}
+  .btn-emas:hover{background:var(--emas2)}
+  .btn-garis{border:2px solid #fff;color:#fff}
+  .btn-garis:hover{background:#fff;color:var(--hijau)}
+  .btn-hijau{background:var(--hijau);color:#fff}
+  .btn-hijau:hover{background:var(--hijau2)}
+  .btn-merah{background:#a33;color:#fff}
+  .wrap{padding:48px 6%;max-width:1050px;margin:0 auto}
+  h2.sec{color:var(--hijau);font-size:1.7rem;border-bottom:3px solid var(--emas);display:inline-block;padding-bottom:6px;margin:34px 0 16px}
+  h2.sec:first-child{margin-top:0}
+  h3{color:var(--hijau2);margin:22px 0 10px;font-size:1.2rem}
+  p{margin-bottom:12px}
+  ul,ol{margin:0 0 14px 22px}
+  li{margin-bottom:6px}
+  .box{border-radius:12px;padding:20px 24px;margin:20px 0;box-shadow:0 5px 16px rgba(11,61,46,.08)}
+  .box-kunci{background:#fff;border-left:6px solid var(--emas)}
+  .box-kasus{background:#fff;border-left:6px solid var(--hijau2)}
+  .box-refleksi{background:#eef4ee;border-left:6px solid var(--hijau)}
+  .box-tips{background:#fff7e0;border-left:6px solid #b7791f}
+  .box-dalil{background:#f0f5ff;border-left:6px solid #2b5fb0}
+  .box-warna{background:#fdeeee;border-left:6px solid #a33}
+  .box h4{color:var(--hijau);margin-bottom:8px}
+  .video{background:#0b241c;color:#fff;border-radius:12px;padding:28px;text-align:center;margin:22px 0}
+  .video .play{font-size:2.2rem}
+  table{width:100%;border-collapse:collapse;background:#fff;margin:16px 0;font-size:.93rem;box-shadow:0 4px 14px rgba(11,61,46,.08);border-radius:10px;overflow:hidden}
+  th{background:var(--hijau);color:#fff;padding:10px 12px;text-align:left}
+  td{padding:9px 12px;border-bottom:1px solid #eee}
+  tr:nth-child(even) td{background:#f8f6ef}
+  .footnav{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin:34px 0}
+  /* UJI FORMATIF */
+  .uji{background:#fff;border-radius:16px;box-shadow:0 8px 26px rgba(11,61,46,.12);padding:34px;margin-top:40px}
+  .uji h2{color:var(--hijau);text-align:center;font-size:1.5rem}
+  .uji .meta{text-align:center;color:#5a6b62;font-size:.9rem;margin-bottom:22px}
+  fieldset{border:2px solid #dfe8e2;border-radius:12px;padding:20px;margin-bottom:26px}
+  legend{font-weight:800;color:var(--hijau2);padding:0 10px}
+  .field{margin-bottom:14px}
+  .field label{display:block;font-weight:600;margin-bottom:5px;font-size:.92rem}
+  .field input,.field select,.field textarea{width:100%;padding:10px 12px;border:1.5px solid #cfd8d2;border-radius:8px;font:inherit;background:#fbfdfb}
+  .field input:focus,.field textarea:focus,.field select:focus{outline:none;border-color:var(--emas)}
+  .q{border-bottom:1px dashed #e3e0d5;padding:14px 4px}
+  .q:last-child{border-bottom:none}
+  .q .tanya{font-weight:600;margin-bottom:8px}
+  .q .opsi{display:block;font-weight:400;padding:5px 8px;border-radius:6px;cursor:pointer}
+  .q .opsi:hover{background:#f3f7f2}
+  .q .opsi input{width:auto;margin-right:8px}
+  .peringatan{background:#fff7e0;border:1.5px solid #e7c65b;border-radius:10px;padding:12px 16px;font-size:.9rem;margin-bottom:18px}
+  .hasil{display:none;background:#0b241c;color:#fff;border-radius:14px;padding:26px;margin:22px 0;text-align:center}
+  .hasil .skor{font-size:3.2rem;font-weight:800;color:var(--emas2)}
+  .hasil .rinci{font-size:.95rem;opacity:.9;margin-top:6px}
+  .hasil .koreksi{text-align:left;margin-top:16px;font-size:.9rem;max-height:220px;overflow:auto;background:rgba(255,255,255,.07);border-radius:8px;padding:12px}
+  .aksi{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:18px}
+  .status{font-size:.88rem;text-align:center;margin-top:12px;color:var(--hijau2);font-weight:600}
+  footer{text-align:center;background:#071f17;color:#cfd8d2;padding:26px 6%;font-size:.88rem}
+  footer a{color:var(--emas2)}
+  @media(max-width:700px){.hero h1{font-size:1.5rem}.uji{padding:20px}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="brand">📗 Durussullughoh X SCU</div>
+  <ul>
+    <li><a href="index.html">Beranda</a></li>
+    <li><a href="index.html#about">Tentang</a></li>
+    <li><a href="index.html#toc">Daftar Bab</a></li>
+    <li><a href="index.html#author">Penulis</a></li>
+    <li><a href="respon-pembaca.html">✍️ Respon Pembaca</a></li>
+  </ul>
+</nav>
+
+<div class="hero" id="top">
+  <span class="label">Pertemuan 2 • Bab 1</span>
+  <h1><span class="ar">الأَوْصَاف</span> (Al-Ausāf):<br>Pengayaan &amp; Latihan Kata Sifat</h1>
+  <p>Sesi pendalaman setelah Pertemuan 1: memperluas kosakata sifat, mengenal sifat ḥaqīqī vs majāzī, sifat yang tidak berubah bentuk, serta melatih penggunaan sifat dalam hiwār dan paragraf deskriptif.</p>
+  <div class="btns">
+    <a class="btn btn-emas" href="#sub1">Mulai Membaca ↓</a>
+    <a class="btn btn-garis" href="1.html">← Pertemuan 1</a>
+    <a class="btn btn-garis" href="index.html">← Daftar Bab</a>
+    <a class="btn btn-emas" href="3.html">Pertemuan 3 →</a>
+  </div>
+</div>
+
+<div class="wrap">
+
+<h2 class="sec">Pendahuluan</h2>
+<p>Pada Pertemuan 1, santri telah mengenal fondasi <span class="ar">النَّعْتُ</span> (kata sifat): pengertian, rukun, dan empat syarat mutāba'ah. Pertemuan 2 hadir sebagai <strong>sesi pengayaan dan latihan</strong> — bukan mengulang, melainkan <em>memperluas</em> dan <em>menguatkan</em>.</p>
+<p>Tiga tujuan utama pertemuan ini: (1) memperkaya kosakata sifat ke ranah warna, rasa, emosi, dan ukuran lanjutan; (2) mengenal perbedaan sifat ḥaqīqī (hakiki) dan majāzī (kiasan) yang sering muncul dalam Al-Qur'an dan sastra Arab; (3) melatih santri menghasilkan hiwār dan paragraf deskriptif yang kaya sifat — keterampilan yang akan menjadi jembatan menuju <span class="ar">أَسْمَاءُ التَّفْضِيْلِ</span> (Pertemuan 3–4).</p>
+<p>Pola "dua pertemuan per topik" dalam buku ini sengaja dirancang agar santri tidak hanya <em>tahu</em>, tetapi <em>terampil</em>. Pertemuan pertama menanamkan konsep; pertemuan kedua menghidupkan konsep itu dalam praktik.</p>
+
+<div class="video">
+  <div class="play">▶️</div>
+  <h3>Video: Latihan الأوصاف — Menghidupkan Kata Sifat dalam Kalimat</h3>
+  <p>Simak video ini untuk melihat bagaimana satu paragraf Arab "hidup" ketika diperkaya dengan kata sifat yang tepat.</p>
+  <small>Sumber: YouTube / Kanal Pendidikan PP Abi Center</small>
+</div>
+
+<div class="box box-kunci">
+  <h4>🔑 Konsep Kunci Pertemuan 2</h4>
+  <p><strong>الصِّفَةُ الْحَقِيْقِيَّةُ (Sifat Hakiki):</strong> sifat yang bermakna harfiah/nyata — bisa dibuktikan panca indra. Contoh: <span class="ar">طَوِيْلٌ</span> (tinggi), <span class="ar">أَحْمَرُ</span> (merah).</p>
+  <p><strong>الصِّفَةُ الْمَجَازِيَّةُ (Sifat Majāzī):</strong> sifat kiasan — bermakna abstrak atau metaforis. Contoh: <span class="ar">يَوْمٌ طَوِيْلٌ</span> (hari yang "panjang" = melelahkan), <span class="ar">رَجُلٌ بَحْرٌ</span> (laki-laki "laut" = sangat dermawan).</p>
+  <p><strong>صِفَاتٌ لَا تَتَغَيَّرُ (Sifat yang Tidak Berubah):</strong> lafal sifat tertentu yang tidak menerima tā' marbūṭah meskipun mausūf-nya muannats. Contoh: <span class="ar">أَحْمَرُ / حَمْرَاءُ</span> (merah), <span class="ar">أَخْضَرُ / خَضْرَاءُ</span> (hijau).</p>
+  <p><strong>الْوَصْفُ بِالْجُمْلَةِ (Sifat Berupa Kalimat):</strong> na'at bisa berupa <em>jumlah ismiyyah</em> atau <em>jumlah fi'liyyah</em> — bukan hanya satu kata. Contoh: <span class="ar">رَأَيْتُ طَالِبًا يَجْلِسُ أَمَامِي</span> (aku melihat siswa yang duduk di depanku).</p>
+</div>
+
+<div class="box box-kasus">
+  <h4>📖 Studi Kasus 2: "Masjid yang Indah atau Masjid yang Indah-indahan?"</h4>
+  <p>Seorang santri menulis: <span class="ar">رَأَيْتُ مَسْجِدًا جَمِيْلًا كَبِيْرًا نَظِيْفًا</span>. Kalimat ini benar secara nahwu, tetapi terasa "datar" karena hanya menumpuk sifat satu kata. Bandingkan dengan versi pengayaan: <span class="ar">رَأَيْتُ مَسْجِدًا جَمِيْلًا، قُبَّتُهُ زَرْقَاءُ، وَمِئْذَنَتُهُ طَوِيْلَةٌ، وَفِنَاؤُهُ وَاسِعٌ نَظِيْفٌ</span> — "Aku melihat masjid yang indah, kubahnya biru, menaranya tinggi, dan halamannya luas bersih."</p>
+  <p><strong>Pembelajaran:</strong> pengayaan sifat bukan sekadar menambah jumlah kata, melainkan <em>memvariasikan pola</em>: sifat satu kata, sifat majāzī, dan sifat berupa jumlah. Inilah yang akan dilatih di pertemuan 2.</p>
+</div>
+
+<div class="box box-dalil">
+  <h4>🕌 Dalil Al-Qur'an &amp; Hadits</h4>
+  <p class="ar" style="font-size:1.35rem;text-align:center">وَالْخَيْلَ وَالْبِغَالَ وَالْحَمِيرَ لِتَرْكَبُوهَا وَزِينَةً ۚ وَيَخْلُقُ مَا لَا تَعْلَمُونَ</p>
+  <p style="text-align:center;font-size:.9rem">"Dan (Dia telah menciptakan) kuda, bagal, dan keledai, agar kamu menungganginya dan (menjadikannya) perhiasan." (QS. An-Naḥl [16]: 8) — <span class="ar">زِينَةً</span> adalah sifat majāzī: kuda bukan "perhiasan" harfiah, melainkan bernilai seperti perhiasan.</p>
+  <p class="ar" style="font-size:1.35rem;text-align:center">وَتَرَى الْجِبَالَ تَحْسَبُهَا جَامِدَةً وَهِيَ تَمُرُّ مَرَّ السَّحَابِ</p>
+  <p style="text-align:center;font-size:.9rem">"Dan kamu lihat gunung-gunung itu, kamu sangka dia tetap di tempatnya, padahal ia berjalan seperti jalannya awan." (QS. An-Naml [27]: 88) — <span class="ar">جَامِدَةً</span> (diam/keras) adalah sifat ḥaqīqī yang dikontraskan dengan gerakan awan.</p>
+  <p class="ar" style="font-size:1.2rem;text-align:center">الْمُؤْمِنُ لِلْمُؤْمِنِ كَالْبُنْيَانِ يَشُدُّ بَعْضُهُ بَعْضًا</p>
+  <p style="text-align:center;font-size:.9rem">"Seorang mukmin terhadap mukmin lainnya bagaikan bangunan yang saling menguatkan." (HR. Bukhari no. 2446 &amp; Muslim no. 2585) — sifat kiasan <span class="ar">كَالْبُنْيَانِ</span> menggambarkan kekuatan persaudaraan.</p>
+</div>
+
+<h2 class="sec" id="sub1">2.1 Pengayaan Kosakata الأوصاف (Lanjutan)</h2>
+<p>Selain 12 sifat dasar di Pertemuan 1, berikut 18 sifat tambahan yang dikelompokkan berdasarkan ranah makna — memudahkan santri mengingat dan memilih sifat yang tepat sesuai konteks.</p>
+
+<h3>2.1.1 Sifat Warna (الأَلْوَان)</h3>
+<table>
+  <tr><th>Mudzakkar</th><th>Muannats</th><th>Arti</th><th>Contoh</th></tr>
+  <tr><td class="ar">أَحْمَرُ</td><td class="ar">حَمْرَاءُ</td><td>merah</td><td class="ar">وَرْدَةٌ حَمْرَاءُ</td></tr>
+  <tr><td class="ar">أَخْضَرُ</td><td class="ar">خَضْرَاءُ</td><td>hijau</td><td class="ar">شَجَرَةٌ خَضْرَاءُ</td></tr>
+  <tr><td class="ar">أَزْرَقُ</td><td class="ar">زَرْقَاءُ</td><td>biru</td><td class="ar">سَمَاءٌ زَرْقَاءُ</td></tr>
+  <tr><td class="ar">أَصْفَرُ</td><td class="ar">صَفْرَاءُ</td><td>kuning</td><td class="ar">شَمْسٌ صَفْرَاءُ</td></tr>
+  <tr><td class="ar">أَبْيَضُ</td><td class="ar">بَيْضَاءُ</td><td>putih</td><td class="ar">ثَوْبٌ أَبْيَضُ</td></tr>
+  <tr><td class="ar">أَسْوَدُ</td><td class="ar">سَوْدَاءُ</td><td>hitam</td><td class="ar">لَيْلَةٌ سَوْدَاءُ</td></tr>
+</table>
+<p style="font-size:.9rem;color:#5a6b62"><strong>Catatan penting:</strong> warna dalam bahasa Arab mengikuti pola <span class="ar">أَفْعَلُ / فَعْلَاءُ</span> (bukan + tā' marbūṭah biasa). Ini adalah pengecualian yang wajib dihafal.</p>
+
+<h3>2.1.2 Sifat Rasa &amp; Perasaan (الطَّعْمُ وَالشُّعُوْرُ)</h3>
+<table>
+  <tr><th>Mudzakkar</th><th>Muannats</th><th>Arti</th><th>Contoh</th></tr>
+  <tr><td class="ar">حُلْوٌ</td><td class="ar">حُلْوَةٌ</td><td>manis</td><td class="ar">تُفَّاحَةٌ حُلْوَةٌ</td></tr>
+  <tr><td class="ar">مُرٌّ</td><td class="ar">مُرَّةٌ</td><td>pahit</td><td class="ar">دَوَاءٌ مُرٌّ</td></tr>
+  <tr><td class="ar">حَارٌّ</td><td class="ar">حَارَّةٌ</td><td>pedas/panas</td><td class="ar">شَايٌ حَارٌّ</td></tr>
+  <tr><td class="ar">بَارِدٌ</td><td class="ar">بَارِدَةٌ</td><td>dingin</td><td class="ar">مَاءٌ بَارِدٌ</td></tr>
+  <tr><td class="ar">سَعِيْدٌ</td><td class="ar">سَعِيْدَةٌ</td><td>senang</td><td class="ar">أُسْرَةٌ سَعِيْدَةٌ</td></tr>
+  <tr><td class="ar">حَزِيْنٌ</td><td class="ar">حَزِيْنَةٌ</td><td>sedih</td><td class="ar">قِصَّةٌ حَزِيْنَةٌ</td></tr>
+</table>
+
+<h3>2.1.3 Sifat Ukuran &amp; Kualitas Lanjutan</h3>
+<table>
+  <tr><th>Mudzakkar</th><th>Muannats</th><th>Arti</th><th>Contoh</th></tr>
+  <tr><td class="ar">وَاسِعٌ</td><td class="ar">وَاسِعَةٌ</td><td>luas</td><td class="ar">حَدِيْقَةٌ وَاسِعَةٌ</td></tr>
+  <tr><td class="ar">ضَيِّقٌ</td><td class="ar">ضَيِّقَةٌ</td><td>sempit</td><td class="ar">زُقَاقٌ ضَيِّقٌ</td></tr>
+  <tr><td class="ar">سَهْلٌ</td><td class="ar">سَهْلَةٌ</td><td>mudah</td><td class="ar">مَسْأَلَةٌ سَهْلَةٌ</td></tr>
+  <tr><td class="ar">صَعْبٌ</td><td class="ar">صَعْبَةٌ</td><td>sulit</td><td class="ar">اِمْتِحَانٌ صَعْبٌ</td></tr>
+  <tr><td class="ar">قَوِيٌّ</td><td class="ar">قَوِيَّةٌ</td><td>kuat</td><td class="ar">إِيْمَانٌ قَوِيٌّ</td></tr>
+  <tr><td class="ar">ضَعِيْفٌ</td><td class="ar">ضَعِيْفَةٌ</td><td>lemah</td><td class="ar">حُجَّةٌ ضَعِيْفَةٌ</td></tr>
+</table>
+
+<h2 class="sec">2.2 Sifat Ḥaqīqī vs Sifat Majāzī</h2>
+<p>Perbedaan ini penting karena banyak ayat Al-Qur'an dan hadits menggunakan sifat majāzī. Memahaminya membantu santri tidak hanya "benar secara nahwu", tetapi juga "peka secara makna".</p>
+
+<table>
+  <tr><th>Aspek</th><th>Sifat Ḥaqīqī (Hakiki)</th><th>Sifat Majāzī (Kiasan)</th></tr>
+  <tr><td>Definisi</td><td>Sifat yang bermakna harfiah, bisa dibuktikan panca indra</td><td>Sifat yang bermakna kiasan/metaforis, tidak harfiah</td></tr>
+  <tr><td>Contoh benda</td><td class="ar">بَيْتٌ كَبِيْرٌ</td><td class="ar">يَوْمٌ كَبِيْرٌ</td></tr>
+  <tr><td>Arti contoh</td><td>"rumah yang besar" (ukurannya nyata)</td><td>"hari yang besar" = hari yang penting/berat (QS. Al-Ḥāqqah)</td></tr>
+  <tr><td>Contoh manusia</td><td class="ar">رَجُلٌ طَوِيْلٌ</td><td class="ar">رَجُلٌ بَحْرٌ</td></tr>
+  <tr><td>Arti contoh</td><td>"laki-laki yang tinggi" (fisik)</td><td>"laki-laki laut" = sangat dermawan/ilmunya luas</td></tr>
+  <tr><td>Contoh dalam Al-Qur'an</td><td class="ar">سَمَاءٌ زَرْقَاءُ</td><td class="ar">كِتَابٌ كَرِيْمٌ</td></tr>
+  <tr><td>Arti contoh</td><td>"langit biru" (warna nyata)</td><td>"kitab yang mulia" (QS. Al-Wāqi'ah: 77 — kemuliaan bukan fisik)</td></tr>
+</table>
+
+<div class="box box-tips">
+  <h4>💡 Cara Membedakan Ḥaqīqī dan Majāzī</h4>
+  <p>• Tanyakan: <em>apakah sifat ini bisa diukur/dilihat/diraba secara langsung?</em> Jika ya → ḥaqīqī. Jika tidak → majāzī.<br>
+  • Sifat majāzī sering muncul dalam konteks <strong>pujian, celaan, atau perumpamaan</strong>.<br>
+  • Dalam Al-Qur'an, sifat majāzī untuk Allah (seperti <span class="ar">سَمِيْعٌ</span>, <span class="ar">بَصِيْرٌ</span>) dipahami sesuai keagungan-Nya — bukan harfiah seperti makhluk.<br>
+  • Latihan: cari 3 sifat majāzī dalam surat pendek (Al-Fātiḥah, Al-Ikhlāṣ, Al-Falaq).</p>
+</div>
+
+<h2 class="sec">2.3 Sifat Berupa Kalimat (الْوَصْفُ بِالْجُمْلَةِ)</h2>
+<p>Selain sifat satu kata (<span class="ar">كَلِمَةٌ</span>), na'at bisa berupa <strong>jumlah ismiyyah</strong> atau <strong>jumlah fi'liyyah</strong>. Pola ini sangat umum dalam Al-Qur'an dan memperkaya deskripsi.</p>
+
+<h3>2.3.1 Na'at Berupa Jumlah Ismiyyah</h3>
+<p class="ar" style="font-size:1.2rem;text-align:center">رَأَيْتُ طَالِبًا كِتَابُهُ جَدِيْدٌ</p>
+<p style="text-align:center">"Aku melihat seorang siswa yang bukunya baru." — <span class="ar">كِتَابُهُ جَدِيْدٌ</span> (jumlah ismiyyah) menjadi na'at dari <span class="ar">طَالِبًا</span>.</p>
+
+<h3>2.3.2 Na'at Berupa Jumlah Fi'liyyah</h3>
+<p class="ar" style="font-size:1.2rem;text-align:center">مَرَرْتُ بِرَجُلٍ يَحْمِلُ كِتَابًا</p>
+<p style="text-align:center">"Aku melewati seorang laki-laki yang membawa sebuah buku." — <span class="ar">يَحْمِلُ كِتَابًا</span> (jumlah fi'liyyah) menjadi na'at dari <span class="ar">رَجُلٍ</span>.</p>
+
+<h3>2.3.3 Syarat Na'at Berupa Jumlah</h3>
+<table>
+  <tr><th>Syarat</th><th>Penjelasan</th><th>Contoh</th></tr>
+  <tr><td>Ma'rifat atau Nakirah?</td><td>Maushūf harus <strong>nakirah</strong> (umumnya)</td><td class="ar">رَأَيْتُ طَالِبًا...</td></tr>
+  <tr><td>Ada dhomir yang kembali ke mausūf?</td><td>Harus ada kata ganti yang merujuk ke mausūf (untuk jumlah ismiyyah)</td><td class="ar">كِتَابُهُ</td></tr>
+  <tr><td>Fi'il mudhari' atau madhi?</td><td>Boleh keduanya (untuk jumlah fi'liyyah)</td><td class="ar">يَجْلِسُ / جَلَسَ</td></tr>
+</table>
+
+<h2 class="sec">2.4 Latihan Hiwār &amp; Paragraf Deskriptif</h2>
+
+<h3>2.4.1 Hiwār Lanjutan — "Menggambarkan Kota"</h3>
+<table>
+  <tr><th>فَاطِمَةُ</th><th>عُمَرُ</th></tr>
+  <tr><td class="ar">كَيْفَ مَدِيْنَتُكِ يَا فَاطِمَةُ؟</td><td class="ar">مَدِيْنَتِي جَمِيْلَةٌ وَوَاسِعَةٌ، فِيهَا شَوَارِعُ طَوِيْلَةٌ وَحَدَائِقُ خَضْرَاءُ.</td></tr>
+  <tr><td class="ar">وَهَلْ فِيهَا مَسَاجِدُ كَبِيْرَةٌ؟</td><td class="ar">نَعَمْ، فِيْهَا مَسْجِدٌ كَبِيْرٌ، مِئْذَنَتُهُ طَوِيْلَةٌ، وَقُبَّتُهُ زَرْقَاءُ جَمِيْلَةٌ.</td></tr>
+  <tr><td class="ar">مَا أَجْمَلَ مَدِيْنَتَكِ! أَنَا أُحِبُّ أَنْ أَزُوْرَهَا.</td><td class="ar">أَهْلًا وَسَهْلًا، أَنْتَ ضَيْفٌ كَرِيْمٌ فِيْهَا.</td></tr>
+</table>
+<p style="font-size:.9rem;color:#5a6b62">Terjemah ringkas: (1) "Bagaimana kotamu, wahai Fāṭimah?" — "Kotaku indah dan luas, di dalamnya ada jalan-jalan panjang dan taman-taman hijau." (2) "Dan apakah di dalamnya ada masjid-masjid besar?" — "Ya, di dalamnya ada masjid besar, menaranya tinggi, dan kubahnya biru indah." (3) "Alangkah indahnya kotamu! Aku ingin mengunjunginya." — "Selamat datang, engkau adalah tamu yang mulia di dalamnya."</p>
+
+<h3>2.4.2 Contoh Paragraf Deskriptif</h3>
+<div class="box box-refleksi">
+  <h4>📝 Paragraf: "Masjid Kampungku"</h4>
+  <p class="ar" style="font-size:1.15rem;line-height:2">فِي قَرْيَتِنَا مَسْجِدٌ صَغِيْرٌ، لَكِنَّهُ جَمِيْلٌ وَنَظِيْفٌ. جُدْرَانُهُ بَيْضَاءُ، وَسَقْفُهُ أَخْضَرُ. أَمَامَ المَسْجِدِ حَدِيْقَةٌ وَاسِعَةٌ، فِيْهَا أَشْجَارٌ طَوِيْلَةٌ وَأَزْهَارٌ حَمْرَاءُ وَصَفْرَاءُ. يَأْتِي النَّاسُ إِلَى هٰذَا المَسْجِدِ كُلَّ يَوْمٍ، لِأَنَّهُ مَكَانٌ هَادِئٌ وَمُفِيْدٌ. أَنَا أُحِبُّ هٰذَا المَسْجِدَ جِدًّا.</p>
+  <p style="font-size:.92rem;color:#5a6b62"><strong>Terjemah:</strong> "Di desa kami ada sebuah masjid kecil, tetapi indah dan bersih. Dindingnya putih, dan atapnya hijau. Di depan masjid ada taman yang luas, di dalamnya ada pohon-pohon tinggi dan bunga-bunga merah serta kuning. Orang-orang datang ke masjid ini setiap hari, karena ia adalah tempat yang tenang dan bermanfaat. Aku sangat mencintai masjid ini."</p>
+  <p style="font-size:.88rem;color:#5a6b62"><strong>Analisis:</strong> paragraf ini menggunakan 11 sifat (صَغِيْرٌ، جَمِيْلٌ، نَظِيْفٌ، بَيْضَاءُ، أَخْضَرُ، وَاسِعَةٌ، طَوِيْلَةٌ، حَمْرَاءُ، صَفْرَاءُ، هَادِئٌ، مُفِيْدٌ) — campuran sifat ḥaqīqī dan majāzī, dengan variasi muannats-mudzakkar yang tepat.</p>
+</div>
+
+<h2 class="sec">2.5 Kesalahan Umum Lanjutan (الأخطاء الشائعة)</h2>
+<div class="box box-warna">
+  <h4>⚠️ Kesalahan yang Sering Terjadi pada Tingkat Lanjut</h4>
+  <table>
+    <tr><th>Salah ❌</th><th>Benar ✅</th><th>Penyebab</th></tr>
+    <tr><td class="ar">سَمَاءٌ أَزْرَقُ</td><td class="ar">سَمَاءٌ زَرْقَاءُ</td><td>Warna harus pakai pola فَعْلَاءُ untuk muannats</td></tr>
+    <tr><td class="ar">وَرْدَةٌ أَحْمَرُ</td><td class="ar">وَرْدَةٌ حَمْرَاءُ</td><td>Sama: warna tidak pakai tā' marbūṭah biasa</td></tr>
+    <tr><td class="ar">رَأَيْتُ طَالِبًا كِتَابٌ جَدِيْدٌ</td><td class="ar">رَأَيْتُ طَالِبًا كِتَابُهُ جَدِيْدٌ</td><td>Na'at jumlah ismiyyah wajib ada dhomir yang kembali ke mausūf</td></tr>
+    <tr><td class="ar">يَوْمٌ سَعِيْدٌ</td><td class="ar">يَوْمٌ سَعِيْدٌ ✅ (ḥaqīqī) / يَوْمٌ طَوِيْلٌ (majāzī)</td><td>Perhatikan konteks: "hari bahagia" bisa ḥaqīqī, "hari panjang" = majāzī</td></tr>
+    <tr><td class="ar">الطَّالِبُ الَّذِي نَاجِحٌ</td><td class="ar">الطَّالِبُ النَّاجِحُ</td><td>Untuk ma'rifat, lebih natural pakai sifat mufrad; "alladzī" untuk jumlah</td></tr>
+  </table>
+</div>
+
+<h2 class="sec">Kesimpulan</h2>
+<p>Pertemuan 2 telah memperkaya fondasi <span class="ar">الأَوْصَاف</span> dari Pertemuan 1: (1) kosakata sifat diperluas ke ranah warna, rasa, emosi, dan kualitas lanjutan; (2) santri mengenal perbedaan sifat ḥaqīqī dan majāzī — kunci memahami keindahan Al-Qur'an; (3) sifat tidak lagi hanya satu kata, tetapi bisa berupa jumlah ismiyyah/fi'liyyah; (4) melalui hiwār dan paragraf deskriptif, santri berlatih <em>menghasilkan</em> bahasa, bukan hanya <em>menganalisis</em>. Penguasaan ini menjadi modal langsung untuk <span class="ar">أَسْمَاءُ التَّفْضِيْلِ</span> (Pertemuan 3–4), karena isim tafdhil pada hakikatnya adalah "sifat tingkat lanjut" dengan pola <span class="ar">أَفْعَلُ</span> yang sudah dikenali dari bab warna.</p>
+
+<h3>📚 Daftar Pustaka</h3>
+<ul>
+  <li>Ibnu Ājurrūm. (t.t.). <em>Al-Ājurrūmiyyah</em>; &amp; Ibnu 'Aqīl. (t.t.). <em>Syarḥu Ājurrūmiyyah</em>. Kairo: Muṣṭafā al-Bābī al-Ḥalabī.</li>
+  <li>Al-Fayyūmī, I., et al. (2009). <em>An-Naḥw al-Wāḍiḥ (Jilid 1–2)</em>. Kairo: Dār al-Ma'ārif.</li>
+  <li>Abdur Rahim, M. (2011). <em>Ad-Durūs al-Lughawiyyah: Durūs al-Lughah al-'Arabiyyah li Ghairi An-Nāṭiqīn Bihā</em>. Riyadh: Maktabah al-Malik Fahd.</li>
+  <li>Al-Ḥāsyimī, A. (1999). <em>Jāmi' ad-Durūs al-'Arabiyyah</em>. Beirut: al-Maktab al-Islāmī.</li>
+  <li>Ziyād, A. F. &amp; Rāsyid, 'A. (2003). <em>Al-I'timād fī Ta'līm al-'Arabiyyah</em>. Riyadh: Maktabah al-Malik Fahd.</li>
+  <li>Thomson, G. &amp; Martinot, T. (1999). <em>Arabic: An Essential Grammar</em>. London: Routledge.</li>
+  <li>Mardlotillah, U. (2026). <em>Durussullughoh X SCU</em>. PP Abi Center Press.</li>
+</ul>
+
+<div class="footnav">
+  <a class="btn btn-hijau" href="1.html">← Pertemuan 1</a>
+  <a class="btn btn-garis" style="border-color:var(--hijau);color:var(--hijau)" href="#top">↑ Ke Atas</a>
+  <a class="btn btn-garis" style="border-color:var(--hijau);color:var(--hijau)" href="index.html">📋 Daftar Bab</a>
+  <a class="btn btn-emas" href="3.html">Pertemuan 3: أسماء التفضيل (Isim Tafdhil) →</a>
+</div>
+
+<!-- ================= UJI FORMATIF ================= -->
+<div class="uji" id="uji">
+  <h2>📋 Uji Formatif 2: الأوصاف — Pengayaan &amp; Latihan</h2>
+  <p class="meta">📝 Bagian A: Pilihan Ganda (10 soal × 10 poin) &nbsp;|&nbsp; ✍️ Bagian B: Essay (5 soal × 20 poin)<br>
+  📚 Materi: Kosakata sifat lanjutan, sifat ḥaqīqī vs majāzī, sifat berupa jumlah, hiwār &amp; paragraf deskriptif</p>
+
+  <div class="peringatan">⚠️ Mohon lengkapi semua data dan <strong>seluruh jawaban</strong> sebelum mengirim. Hasil akan dikirim sebagai email baru ke guru (PP Abi Center).</div>
+
+  <form id="formUji" onsubmit="return false;">
+    <fieldset>
+      <legend>📋 Data Peserta</legend>
+      <div class="field"><label>Nama Lengkap *</label><input type="text" id="dNama" required placeholder="Nama santri / peserta"></div>
+      <div class="field"><label>No. Absen / ID Santri</label><input type="text" id="dAbsen" placeholder="Contoh: X-SCU-07"></div>
+      <div class="field"><label>Kelas / Rombongan Belajar *</label><input type="text" id="dKelas" required placeholder="Contoh: X SCU – Kelompok A"></div>
+      <div class="field"><label>Kategori Peserta</label>
+        <select id="dKategori">
+          <option>Santri PP Abi Center</option><option>Siswa Sekolah</option><option>Umum / Pembelajar Mandiri</option><option>Guru / Musyrif</option>
+        </select>
+      </div>
+      <div class="field"><label>Tanggal Ujian *</label><input type="date" id="dTanggal" required></div>
+      <div class="field"><label>Asal Pesantren / Instansi</label><input type="text" id="dAsal" placeholder="Opsional"></div>
+    </fieldset>
+
+    <fieldset>
+      <legend>📋 Bagian A – Pilihan Ganda</legend>
+      <div class="q"><div class="tanya">1. Sifat yang bermakna harfiah dan bisa dibuktikan dengan panca indra disebut…</div>
+        <label class="opsi"><input type="radio" name="pg1" value="a"> a. صِفَةٌ مَجَازِيَّةٌ</label>
+        <label class="opsi"><input type="radio" name="pg1" value="b"> b. صِفَةٌ حَقِيْقِيَّةٌ</label>
+        <label class="opsi"><input type="radio" name="pg1" value="c"> c. صِفَةٌ مُشْتَقَّةٌ</label>
+        <label class="opsi"><input type="radio" name="pg1" value="d"> d. صِفَةٌ جَامِدَةٌ</label></div>
+      <div class="q"><div class="tanya">2. Contoh sifat majāzī adalah…</div>
+        <label class="opsi"><input type="radio" name="pg2" value="a"> a. <span class="ar">بَيْتٌ كَبِيْرٌ</span></label>
+        <label class="opsi"><input type="radio" name="pg2" value="b"> b. <span class="ar">سَمَاءٌ زَرْقَاءُ</span></label>
+        <label class="opsi"><input type="radio" name="pg2" value="c"> c. <span class="ar">يَوْمٌ طَوِيْلٌ</span> (hari yang melelahkan)</label>
+        <label class="opsi"><input type="radio" name="pg2" value="d"> d. <span class="ar">قَلَمٌ أَحْمَرُ</span></label></div>
+      <div class="q"><div class="tanya">3. Bentuk muannats dari <span class="ar">أَحْمَرُ</span> (merah) adalah…</div>
+        <label class="opsi"><input type="radio" name="pg3" value="a"> a. <span class="ar">أَحْمَرَةٌ</span></label>
+        <label class="opsi"><input type="radio" name="pg3" value="b"> b. <span class="ar">حَمْرَاءُ</span></label>
+        <label class="opsi"><input type="radio" name="pg3" value="c"> c. <span class="ar">حُمْرَةٌ</span></label>
+        <label class="opsi"><input type="radio" name="pg3" value="d"> d. <span class="ar">أَحْمَرِيَّةٌ</span></label></div>
+      <div class="q"><div class="tanya">4. Pada kalimat <span class="ar">رَأَيْتُ طَالِبًا يَجْلِسُ أَمَامِي</span>, na'at-nya berupa…</div>
+        <label class="opsi"><input type="radio" name="pg4" value="a"> a. Kata satu (مُفْرَد)</label>
+        <label class="opsi"><input type="radio" name="pg4" value="b"> b. Jumlah ismiyyah</label>
+        <label class="opsi"><input type="radio" name="pg4" value="c"> c. Jumlah fi'liyyah</label>
+        <label class="opsi"><input type="radio" name="pg4" value="d"> d. Syibh jumlah</label></div>
+      <div class="q"><div class="tanya">5. Syarat na'at berupa jumlah ismiyyah adalah…</div>
+        <label class="opsi"><input type="radio" name="pg5" value="a"> a. Maushūf harus ma'rifat</label>
+        <label class="opsi"><input type="radio" name="pg5" value="b"> b. Harus ada dhomir yang kembali ke maushūf</label>
+        <label class="opsi"><input type="radio" name="pg5" value="c"> c. Fi'il-nya harus madhi</label>
+        <label class="opsi"><input type="radio" name="pg5" value="d"> d. Tidak boleh ada dhomir</label></div>
+      <div class="q"><div class="tanya">6. Terjemah Arab yang benar untuk "bunga merah" adalah…</div>
+        <label class="opsi"><input type="radio" name="pg6" value="a"> a. <span class="ar">وَرْدَةٌ أَحْمَرُ</span></label>
+        <label class="opsi"><input type="radio" name="pg6" value="b"> b. <span class="ar">وَرْدَةٌ حَمْرَاءُ</span></label>
+        <label class="opsi"><input type="radio" name="pg6" value="c"> c. <span class="ar">وَرْدَةٌ أَحْمَرَةٌ</span></label>
+        <label class="opsi"><input type="radio" name="pg6" value="d"> d. <span class="ar">وَرْدَةٌ حُمْرَةٌ</span></label></div>
+      <div class="q"><div class="tanya">7. Dalam paragraf deskriptif, fungsi utama kata sifat adalah…</div>
+        <label class="opsi"><input type="radio" name="pg7" value="a"> a. Mengubah makna kata benda</label>
+        <label class="opsi"><input type="radio" name="pg7" value="b"> b. Memperkaya dan menghidupkan gambaran</label>
+        <label class="opsi"><input type="radio" name="pg7" value="c"> c. Mengganti kata kerja</label>
+        <label class="opsi"><input type="radio" name="pg7" value="d"> d. Menghubungkan dua kalimat</label></div>
+      <div class="q"><div class="tanya">8. <span class="ar">كِتَابٌ كَرِيْمٌ</span> dalam QS. Al-Wāqi'ah: 77 adalah contoh sifat…</div>
+        <label class="opsi"><input type="radio" name="pg8" value="a"> a. Ḥaqīqī (kemuliaan fisik)</label>
+        <label class="opsi"><input type="radio" name="pg8" value="b"> b. Majāzī (kemuliaan makna/kedudukan)</label>
+        <label class="opsi"><input type="radio" name="pg8" value="c"> c. Mufrad (tunggal)</label>
+        <label class="opsi"><input type="radio" name="pg8" value="d"> d. Jama' (jamak)</label></div>
+      <div class="q"><div class="tanya">9. Pola warna dalam bahasa Arab umumnya mengikuti wazan…</div>
+        <label class="opsi"><input type="radio" name="pg9" value="a"> a. <span class="ar">فَاعِلٌ / فَاعِلَةٌ</span></label>
+        <label class="opsi"><input type="radio" name="pg9" value="b"> b. <span class="ar">فَعِيْلٌ / فَعِيْلَةٌ</span></label>
+        <label class="opsi"><input type="radio" name="pg9" value="c"> c. <span class="ar">أَفْعَلُ / فَعْلَاءُ</span></label>
+        <label class="opsi"><input type="radio" name="pg9" value="d"> d. <span class="ar">مُفْعِلٌ / مُفْعِلَةٌ</span></label></div>
+      <div class="q"><div class="tanya">10. Kalimat <span class="ar">رَأَيْتُ طَالِبًا كِتَابٌ جَدِيْدٌ</span> salah karena…</div>
+        <label class="opsi"><input type="radio" name="pg10" value="a"> a. Tidak ada dhomir yang kembali ke maushūf</label>
+        <label class="opsi"><input type="radio" name="pg10" value="b"> b. I'rab na'at salah</label>
+        <label class="opsi"><input type="radio" name="pg10" value="c"> c. Ta'nīts salah</label>
+        <label class="opsi"><input type="radio" name="pg10" value="d"> d. Tidak ada kesalahan</label></div>
+    </fieldset>
+
+    <fieldset>
+      <legend>✍️ Bagian B – Essay</legend>
+      <div class="q"><div class="tanya">1. Jelaskan perbedaan sifat ḥaqīqī dan sifat majāzī, lalu berikan masing-masing 3 contoh lengkap dengan artinya!</div>
+        <textarea name="essay1" rows="4" placeholder="Tuliskan jawaban Anda..."></textarea></div>
+      <div class="q"><div class="tanya">2. Buatlah 5 kalimat Arab dengan pola warna (أَفْعَلُ / فَعْلَاءُ) untuk menggambarkan benda-benda di sekitarmu, lengkap dengan artinya!</div>
+        <textarea name="essay2" rows="4" placeholder="Tuliskan jawaban Anda..."></textarea></div>
+      <div class="q"><div class="tanya">3. Ubahlah kalimat berikut menjadi na'at berupa jumlah fi'liyyah: <span class="ar">رَأَيْتُ رَجُلًا طَوِيْلًا</span> → "Aku melihat laki-laki yang tingginya..." (lengkapi dengan fi'il yang sesuai)!</div>
+        <textarea name="essay3" rows="3" placeholder="Tuliskan jawaban Anda..."></textarea></div>
+      <div class="q"><div class="tanya">4. Tulislah paragraf deskriptif singkat (5-7 kalimat) tentang "Kelas Kami" dengan menggunakan minimal 8 kata sifat berbeda (campuran ḥaqīqī dan majāzī), lengkap dengan artinya!</div>
+        <textarea name="essay4" rows="5" placeholder="Tuliskan jawaban Anda..."></textarea></div>
+      <div class="q"><div class="tanya">5. Perbaiki tiga kalimat berikut dan jelaskan kesalahannya: (a) <span class="ar">سَمَاءٌ أَزْرَقُ</span> (b) <span class="ar">رَأَيْتُ طَالِبًا يَجْلِسُ</span> (tanpa dhomir) (c) <span class="ar">وَرْدَةٌ أَحْمَرُ</span></div>
+        <textarea name="essay5" rows="4" placeholder="Tuliskan jawaban Anda..."></textarea></div>
+    </fieldset>
+
+    <div class="hasil" id="panelHasil">
+      <div class="skor" id="skorAngka">0</div>
+      <div class="rinci" id="skorRinci">Bagian A (PG): 0/100 | Bagian B (Essay): dinilai guru (maks 100)</div>
+      <div class="koreksi" id="koreksi"></div>
+    </div>
+
+    <div class="aksi">
+      <button type="button" class="btn btn-emas" onclick="kirimJawaban()">✉️ Kirim Jawaban &amp; Lihat Hasil</button>
+      <button type="button" class="btn btn-hijau" onclick="unduhPDF()">📥 Unduh PDF Lengkap</button>
+      <button type="button" class="btn btn-hijau" onclick="unduhSkor()">📊 Unduh Skor Saja</button>
+      <button type="button" class="btn btn-garis" style="border-color:var(--hijau);color:var(--hijau)" onclick="emailDosen()">✉️ Kirim Email Guru (mailto)</button>
+      <button type="button" class="btn btn-merah" onclick="mulaiUlang()">🔄 Mulai Ulang</button>
+    </div>
+    <div class="status" id="status"></div>
+  </form>
+</div>
+
+</div>
+
+<footer>
+  © 2026 Utami Mardlotillah, S.Ak — PP Abi Center |
+  📧 <a href="mailto:utamimardlotillah@gmail.com">utamimardlotillah@gmail.com</a> |
+  <a href="index.html">Kembali ke Beranda</a>
+</footer>
+
+<script>
+/* ============ UJI FORMATIF 2 — Durussullughoh X SCU ============
+   Email tujuan: utamimardlotillah@gmail.com (via formSubmit.co,
+   template "table" => setiap kiriman menjadi email baru yang rapi).
+   Catatan: kirim pertama kali memicu email AKTIVASI dari
+   FormSubmit ke inbox email di atas — klik link aktivasi sekali. */
+const EMAIL = "utamimardlotillah@gmail.com";
+const KUNCI = {pg1:"b",pg2:"c",pg3:"b",pg4:"c",pg5:"b",pg6:"b",pg7:"b",pg8:"b",pg9:"c",pg10:"a"};
+const TEKS_PG = {
+ pg1:"Ṣifat ḥaqīqiyyah", pg2:"يَوْمٌ طَوِيْلٌ (majāzī)", pg3:"حَمْرَاءُ", pg4:"Jumlah fi'liyyah",
+ pg5:"Harus ada dhomir kembali ke maushūf", pg6:"وَرْدَةٌ حَمْرَاءُ", pg7:"Memperkaya gambaran",
+ pg8:"Majāzī (kemuliaan makna)", pg9:"أَفْعَلُ / فَعْلَاءُ", pg10:"Tidak ada dhomir kembali ke maushūf"
+};
+const TEKS_ESSAY = {
+ essay1:"Perbedaan ṣifat ḥaqīqī vs majāzī + 3 contoh masing-masing",
+ essay2:"5 kalimat warna dengan pola أَفْعَلُ/فَعْلَاءُ",
+ essay3:"Ubah ke na'at jumlah fi'liyyah",
+ essay4:"Paragraf deskriptif 'Kelas Kami' (min. 8 sifat)",
+ essay5:"Perbaikan 3 kalimat keliru"
+};
+
+function ambilData(){
+  return {
+    Nama: v("dNama"), NIS: v("dAbsen"), Kelas: v("dKelas"),
+    Kategori: v("dKategori"), Tanggal: v("dTanggal"), Asal: v("dAsal")
+  };
+}
+function v(id){const e=document.getElementById(id);return e?e.value.trim():"";}
+function radio(nm){const e=document.querySelector(`input[name="${nm}"]:checked`);return e?e.value:"";}
+
+function validasi(){
+  const d = ambilData();
+  if(!d.Nama || !d.Kelas || !d.Tanggal){ alert("⚠️ Lengkapi data peserta: Nama, Kelas, dan Tanggal."); document.getElementById("dNama").focus(); return null; }
+  const pg = {};
+  for(let i=1;i<=10;i++){ pg["pg"+i]=radio("pg"+i); if(!pg["pg"+i]){ alert("⚠️ Bagian A belum lengkap (soal PG "+i+")."); return null; } }
+  const es = {};
+  for(let i=1;i<=5;i++){ const t=document.querySelector(`textarea[name="essay${i}"]`); if(!t.value.trim()){ alert("⚠️ Bagian B belum lengkap (essay "+i+")."); t.focus(); return null; } es["essay"+i]=t.value.trim(); }
+  return {d,pg,es};
+}
+
+function hitung(pg){
+  let benar=0, detail=[];
+  for(let i=1;i<=10;i++){
+    const ok = pg["pg"+i]===KUNCI["pg"+i];
+    if(ok) benar++;
+    detail.push({no:i, jawaban:pg["pg"+i], kunci:KUNCI["pg"+i], ok});
+  }
+  return {benar, skorPG: benar*10, detail};
+}
+
+function tampilkanHasil(res){
+  const p=document.getElementById("panelHasil");
+  document.getElementById("skorAngka").textContent = res.skorPG;
+  document.getElementById("skorRinci").textContent =
+    `Bagian A (PG): ${res.skorPG}/100 (${res.benar}/10 benar) | Bagian B (Essay): dinilai guru (maks 100) | Nilai akhir = PG + Essay`;
+  document.getElementById("koreksi").innerHTML =
+    "<strong>Koreksi Bagian A:</strong><br>" + res.detail.map(x=>
+      `Soal ${x.no}: ${x.ok?"✅ benar":"❌ salah (kunci: "+x.kunci+")"}`).join("<br>");
+  p.style.display="block";
+  p.scrollIntoView({behavior:"smooth"});
+  localStorage.setItem("uf2_hasil", JSON.stringify(res));
+}
+
+function payload(res){
+  const d=res.d, p=hitung(res.pg);
+  const body = {_subject:`Hasil Uji Formatif Pertemuan 2 (الأوصاف - Pengayaan) — ${d.Nama}`, _template:"table", _captcha:"false",
+    "Nama":d.Nama,"NIS/ID":d.NIS||"-","Kelas":d.Kelas,"Kategori":d.Kategori,"Tanggal":d.Tanggal,"Asal":d.Asal||"-",
+    "Skor PG":p.skorPG+"/100","Jumlah Benar PG":p.benar+"/10"};
+  for(let i=1;i<=10;i++) body["PG"+i]=res.pg["pg"+i]+" (kunci: "+KUNCI["pg"+i]+")";
+  for(let i=1;i<=5;i++) body["Essay"+i]=res.es["essay"+i];
+  return body;
+}
+
+async function kirimJawaban(){
+  const res = validasi(); if(!res) return;
+  const p = hitung(res.pg); tampilkanHasil(p);
+  const st=document.getElementById("status");
+  st.textContent="⏳ Mengirim jawaban ke email guru...";
+  try{
+    const r = await fetch(`https://formsubmit.co/ajax/${EMAIL}`,{
+      method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},
+      body:JSON.stringify(payload(res))
+    });
+    if(r.ok){ st.textContent="✅ Jawaban terkirim ke "+EMAIL+". Terima kasih!"; }
+    else throw new Error();
+  }catch(e){
+    st.textContent="⚠️ Gagal mengirim. Pastikan koneksi internet, atau gunakan tombol 'Kirim Email Guru (mailto)'. Hasil tetap tersimpan di halaman ini.";
+  }
+}
+
+function ringkasTeks(res){
+  const p=hitung(res.pg); let t="HASIL UJI FORMATIF 2 — الأوصاف: Pengayaan & Latihan (Durussullughoh X SCU)\n"+"=".repeat(68)+"\n";
+  const d=res.d;
+  t+=`Nama: ${d.Nama}\nNIS/ID: ${d.NIS}\nKelas: ${d.Kelas}\nKategori: ${d.Kategori}\nTanggal: ${d.Tanggal}\nAsal: ${d.Asal}\n\n`;
+  t+=`SKOR BAGIAN A (PG): ${p.skorPG}/100  (${p.benar}/10 benar)\n`;
+  t+=`SKOR BAGIAN B (Essay): dinilai guru (maks 100)\n\nJAWABAN PG:\n`;
+  for(let i=1;i<=10;i++) t+=`  PG${i}: ${res.pg["pg"+i]}  (kunci: ${KUNCI["pg"+i]})\n`;
+  t+="\nJAWABAN ESSAY:\n";
+  for(let i=1;i<=5;i++) t+=`  Essay${i}: ${res.es["essay"+i]}\n`;
+  return t;
+}
+
+function unduhPDF(){
+  const res=validasi(); if(!res) return;
+  const w=window.open("","_blank");
+  w.document.write(`<html dir="ltr"><head><meta charset="utf-8"><title>Uji Formatif 2 — ${res.d.Nama}</title>
+  <style>body{font-family:Georgia,serif;padding:28px;color:#222}h1{color:#0b3d2e}table{border-collapse:collapse;width:100%;margin:12px 0}
+  td,th{border:1px solid #999;padding:7px;font-size:13px}th{background:#0b3d2e;color:#fff}.ar{font-family:'Amiri',serif;font-size:17px}
+  @media print{button{display:none}}</style></head><body>
+  <h1>📗 Durussullughoh X SCU — Uji Formatif Pertemuan 2: <span class="ar">الأَوْصَاف (Pengayaan &amp; Latihan)</span></h1>
+  <table><tr><th>Nama</th><td>${res.d.Nama}</td><th>NIS/ID</th><td>${res.d.NIS||"-"}</td></tr>
+  <tr><th>Kelas</th><td>${res.d.Kelas}</td><th>Kategori</th><td>${res.d.Kategori}</td></tr>
+  <tr><th>Tanggal</th><td>${res.d.Tanggal}</td><th>Asal</th><td>${res.d.Asal||"-"}</td></tr></table>
+  <h3>Bagian A — Pilihan Ganda</h3><table><tr><th>No</th><th>Jawaban</th><th>Kunci</th><th>Skor</th></tr>
+  ${hitung(res.pg).detail.map(x=>`<tr><td>${x.no}</td><td>${x.jawaban}</td><td>${x.kunci}</td><td>${x.ok?10:0}</td></tr>`).join("")}
+  <tr><th colspan="3">Total PG</th><th>${hitung(res.pg).skorPG}/100</th></tr></table>
+  <h3>Bagian B — Essay (dinilai guru)</h3>
+  ${[1,2,3,4,5].map(i=>`<p><strong>${i}. ${TEKS_ESSAY["essay"+i]}</strong><br>${res.es["essay"+i]}</p>`).join("")}
+  <p style="margin-top:24px;color:#555">Nilai akhir = PG + Essay (maks 200 → dikonversi guru). Kirim ke: ${EMAIL}</p>
+  <button onclick="window.print()">🖨️ Cetak / Simpan PDF</button></body></html>`);
+  w.document.close();
+}
+
+function unduhSkor(){
+  const res=validasi(); if(!res) return;
+  const blob=new Blob([ringkasTeks(res)],{type:"text/plain;charset=utf-8"});
+  const a=document.createElement("a");
+  a.href=URL.createObjectURL(blob);
+  a.download=`Skor_UjiFormatif2_${res.d.Nama.replace(/\s+/g,"_")}.txt`;
+  a.click();
+}
+
+function emailDosen(){
+  const res=validasi(); if(!res) return;
+  const t=ringkasTeks(res);
+  window.location.href=`mailto:${EMAIL}?subject=${encodeURIComponent("Hasil Uji Formatif 2 (الأوصاف - Pengayaan) — "+res.d.Nama)}&body=${encodeURIComponent(t)}`;
+}
+
+function mulaiUlang(){
+  if(!confirm("Reset seluruh jawaban dan hasil?")) return;
+  document.getElementById("formUji").reset();
+  document.getElementById("panelHasil").style.display="none";
+  document.getElementById("status").textContent="";
+  localStorage.removeItem("uf2_hasil");
+}
+
+/* restore hasil terakhir */
+window.addEventListener("load",()=>{
+  const s=localStorage.getItem("uf2_hasil");
+  if(s){ const p=document.getElementById("panelHasil"); p.style.display="block";
+    const r=JSON.parse(s);
+    document.getElementById("skorAngka").textContent=r.skorPG;
+    document.getElementById("skorRinci").textContent=`Hasil terakhir: Bagian A (PG): ${r.skorPG}/100 | Essay dinilai guru`;
+    document.getElementById("koreksi").innerHTML="<strong>Koreksi Bagian A:</strong><br>"+r.detail.map(x=>`Soal ${x.no}: ${x.ok?"✅":"❌ (kunci "+x.kunci+")"}`).join("<br>");
+  }
+});
+</script>
+</body>
+</html>
